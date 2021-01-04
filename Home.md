@@ -12,5 +12,6 @@ The current alpha build has support for:
 * Player management
 * Tiled map creation and management (iso is a work in progress)
   * Including a world/map editor
+* Bitmap font support
 
  
