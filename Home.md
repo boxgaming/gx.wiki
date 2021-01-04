@@ -13,5 +13,7 @@ The current alpha build has support for:
 * Tiled map creation and management (iso is a work in progress)
   * Including a world/map editor
 * Bitmap font support
+* Collision detection
+* Basic gravity
 
  
