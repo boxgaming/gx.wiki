@@ -2,6 +2,14 @@
 
 GX is a basic game engine... literally. This is a Game Engine built in and for [QB64](https://www.qb64.org), a modern QBasic/QuickBASIC programming language.
 
-GX supports basic 2D gaming: 2D platformer, top-down, etc.... you know, classic NES/SNES type games.
+GX supports basic 2D gaming: platformer, top-down, etc.... you know, classic NES/SNES type games.  The roadmap includes support for isometric tiled games as well.
+
+The goal here is to create a flexible, event-based game engine.  Based on your game requirements you can use as much or as little of it as you need, but the engine will take care of the main tasks of managing the game loop, background image(s), tile and sprite drawing and scene placement and rendering.
+
+The current alpha build has support for:
+* Scene management
+* Entity(sprite) management
+* Player management
+*
 
  
