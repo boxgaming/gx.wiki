@@ -1,5 +1,5 @@
-Why QBasic?
-Because it is fun.
+1. Why QBasic?
+> Because it is fun.
 
-Really?
-Yes, you should give it a try.
+2. Really?
+> Yes, you should give it a try.
