@@ -1,1 +1,1 @@
-(c) 2021 boxgaming
+© 2021 boxgaming
