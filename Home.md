@@ -6,7 +6,7 @@ GX supports basic 2D gaming: platformer, top-down, etc.... you know, classic NES
 
 The goal here is to create a flexible, event-based game engine.  Based on your game requirements you can use as much or as little of it as you need, but the engine will take care of the main tasks of managing the game loop and screen buffering for the display.
 
-The current alpha build has support for:
+The current alpha version has support for:
 * Scene(viewport) management
 * Entity(sprite) management
 * Player management
