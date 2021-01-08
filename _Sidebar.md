@@ -1,4 +1,4 @@
 Getting Started  
-Scene  
-Map  
+The Scene  
 Entities  
+Maps  
