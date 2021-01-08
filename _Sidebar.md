@@ -2,5 +2,5 @@
 The Scene  
 Entities  
 Maps  
-Collision Detection
+Collision Detection  
 Fonts  
