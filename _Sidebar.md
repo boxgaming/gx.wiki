@@ -1,6 +1,6 @@
 [Getting Started](Getting-Started)  
 The Scene  
 Entities  
-Events  
 Maps  
+Collision Detection
 Fonts  
