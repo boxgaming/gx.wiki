@@ -1,4 +1,4 @@
-* Getting Started
-* Scene
-* Map
-* Entities
+Getting Started  
+Scene  
+Map  
+Entities  
