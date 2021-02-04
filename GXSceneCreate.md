@@ -11,7 +11,7 @@ Once the game loop completes print a message and exit.
 '$include: 'gx.bi'
 
 GXSceneCreate 320, 200
-GXSceneStart
+**GXSceneStart**
 
 SUB GXOnGameEvent (e as GXEvent)
     SELECT CASE e.event
