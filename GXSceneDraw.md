@@ -2,7 +2,7 @@
 GXSceneDraw
 
 ## Description
-Draw the scene.
+Draw the scene.  
 This method is called automatically when GX is managing the event/game loop. Call this method for each page draw event when the event/game loop is being handled externally.
 
 ## Examples
