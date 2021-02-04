@@ -11,4 +11,7 @@ GXSceneCreate 320, 200
 ```
 
 ## See Also
-GXSceneResize, GXSceneDraw, GXSceneStart, GXSceneStop
+[GXSceneDraw](GXSceneDraw),
+[GXSceneResize](GXSceneResize), 
+[GXSceneStart](GXSceneStart),
+[GXSceneStop](GXSceneStop)
