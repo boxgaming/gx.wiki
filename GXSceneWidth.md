@@ -1,5 +1,5 @@
 ## Syntax
-_sceneX%_ = **GXSceneWidth**
+_sceneWidth%_ = **GXSceneWidth**
 
 ## Description
 Returns the scene width.
