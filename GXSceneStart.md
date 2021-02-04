@@ -9,7 +9,7 @@ Game events will be sent to the GXOnGameEvent method during the game loop execut
 ## Examples
 _Example1_: Create a scene and start the game loop.  Exit the game loop when the user presses the ESC key.
 Once the game loop completes print a message and exit.
-```basic
+```vbs
 '$INCLUDE: 'gx.bi'
 
 GXSceneCreate 320, 200
