@@ -1,5 +1,5 @@
 ## Syntax
-GXSceneMove _dx&_, _dy&_
+**GXSceneMove** _dx&_, _dy&_
 
 ## Description
 Move the scene position by the number of pixels specified by the dx and dy values.  
