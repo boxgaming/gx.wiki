@@ -13,7 +13,7 @@ Once the game loop completes print a message and exit.
 GXSceneCreate 320, 200
 GXSceneStart
 
-SUB GXOnGameEvent (e as GXEvent)
+SUB GXOnGameEvent (e AS GXEvent)
     SELECT CASE e.event
         CASE GXEVENT_UPDATE
             IF GXKeyDown(GXKEY_ESC) THEN GXSceneStop
