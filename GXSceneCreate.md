@@ -1,16 +1,30 @@
 ## Syntax
-GXSceneCreate _sceneWidth%_, _sceneHeight%_
+GXSceneStart
 
 ## Description
-Creates a new scene with the specified pixel width and height.
+Start the game loop.  
 
 ## Examples
-_Example1_: Create a new scene 320 pixels wide and 200 pixels tall.  
+_Example1_: Create a scene and start the game loop.  The game loop will exit when the user presses the ESC key.
+Once the game loop completes print a message and exit.
 ```
+'$include: 'gx.bi'
+
 GXSceneCreate 320, 200
+GXSceneStart
+
+SUB GXOnGameEvent (e as GXEvent)
+    SELECT CASE e.event
+        CASE GXEVENT_UPDATE
+            IF GXKeyDown(GXKEY_ESC) THEN GXSceneStop
+    END SELECT
+END SUB
+
+'$include: 'gx.bm'
 ```
 
 ## See Also
+[GXSceneCreate](GXSceneCreate),
 [GXSceneDraw](GXSceneDraw),
 [GXSceneResize](GXSceneResize), 
 [GXSceneStart](GXSceneStart),
