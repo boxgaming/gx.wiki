@@ -1,5 +1,5 @@
 ## Syntax
-GXScenePos _x&_, _y&_
+**GXScenePos** _x&_, _y&_
 
 ## Description
 Position the scene at the specified x and y coordinates.  
