@@ -2,10 +2,10 @@
 _sceneX%_ = **GXSceneWidth**
 
 ## Description
-Returns the scene's width.
+Returns the scene width.
 
 ## Examples
-_Example1_: Get the scene's current width. 
+_Example1_: Get the scene width. 
 ```vb
 DIM sceneWidth AS INTEGER
 sceneWidth = GXSceneWidth
