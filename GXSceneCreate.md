@@ -12,6 +12,7 @@ Once the game loop completes print a message and exit.
 
 GXSceneCreate 320, 200
 GXSceneStart
+PRINT "Game Over"
 
 SUB GXOnGameEvent (e AS GXEvent)
     SELECT CASE e.event
