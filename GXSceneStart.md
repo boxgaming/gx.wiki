@@ -1,5 +1,5 @@
 ## Syntax
-GXSceneStart
+**GXSceneStart**
 
 ## Description
 Start the game loop.  
