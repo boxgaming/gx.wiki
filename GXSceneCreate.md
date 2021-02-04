@@ -1,5 +1,5 @@
 ## Syntax
-GXSceneCreate _sceneWidth%_, _sceneHeight%_
+**GXSceneCreate** _sceneWidth%_, _sceneHeight%_
 
 ## Description
 Creates a new scene with the specified pixel width and height.
