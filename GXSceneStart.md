@@ -4,7 +4,7 @@ GXSceneStart
 ## Description
 Start the game loop.  
 This method will not return control to the calling program until the game loop is interrupted with the GXSceneStop method.
-Game events will be sent to the GXOnGameEvent method during the game loop execution.
+Game events will be sent to the GXOnGameEvent method throughout game loop execution.
 
 ## Examples
 _Example1_: Create a scene and start the game loop.  Exit the game loop when the user presses the ESC key.
