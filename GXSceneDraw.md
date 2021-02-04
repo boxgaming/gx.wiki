@@ -1,5 +1,5 @@
 ## Syntax
-GXSceneDraw
+**GXSceneDraw**
 
 ## Description
 Draw the scene.  
