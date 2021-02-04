@@ -12,4 +12,7 @@ GXSceneDraw
 ```
 
 ## See Also
-GXSceneResize, GXSceneDraw, GXSceneStart, GXSceneStop
+[GXSceneCreate](GXSceneCreate), 
+[GXSceneResize](GXSceneResize), 
+[GXSceneStart](GXSceneStart),
+[GXSceneStop](GXSceneStop)
