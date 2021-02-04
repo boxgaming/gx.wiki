@@ -1,5 +1,5 @@
 ## Syntax
-GXSceneResize _sceneWidth%_, _sceneHeight%_
+**GXSceneResize** _sceneWidth%_, _sceneHeight%_
 
 ## Description
 Resize the scene with the specified pixel width and height.
