@@ -2,7 +2,7 @@
 **GXScenePos** _x&_, _y&_
 
 ## Description
-Position the scene at the specified x and y coordinates.  
+Positions the scene at the specified x and y coordinates.  
 The default position for a scene is (0,0). Negative x and y values are valid.
 
 ## Examples
