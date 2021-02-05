@@ -8,8 +8,12 @@ This value will be zero unless a tiled map has been created or loaded.
 ## Examples
 _Example1_: Get the number of tile columns in the scene. 
 ```vb
+'$INCLUDE: 'gx.bi'
+
 DIM sceneCols AS INTEGER
 sceneCols = GXSceneColumns
+
+'$INCLUDE: 'gx.bm'
 ```
 
 ## See Also
