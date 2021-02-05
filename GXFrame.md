@@ -1,5 +1,5 @@
 ## Syntax
-frame~& = **GXFrame**
+_frame~&_ = **GXFrame**
 
 ## Description
 Returns the current frame.  
