@@ -7,7 +7,6 @@ This method is called automatically when GX is managing the event/game loop. Cal
 
 ## Examples
 _Example1_: When embedded within a QB64 Inform UI project, draw the scene within the context of the external event loop.  
-TODO: complete this example
 ```
 '$INCLUDE: 'gx.bi'
 ...
@@ -27,7 +26,7 @@ END SUB
 ```
 
 ## See Also
-[GXSceneCreate](GXSceneCreate), 
+[GXSceneCreate], 
 [GXSceneResize](GXSceneResize), 
 [GXSceneStart](GXSceneStart),
 [GXSceneStop](GXSceneStop)
