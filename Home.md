@@ -16,5 +16,5 @@ The current alpha version has support for:
 * Bitmap font support
 * Collision detection
 * Basic gravity
-
+* Interactive Debugging
  
