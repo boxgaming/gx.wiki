@@ -1,7 +1,7 @@
-[Getting Started](Getting-Started)  
-[FAQ](FAQ)  
+[[Getting Started]]  
 The Scene  
 Entities  
 Maps  
 Collision Detection  
 Fonts  
+[[FAQ]]
