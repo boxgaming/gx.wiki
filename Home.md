@@ -14,6 +14,8 @@ The current alpha version has support for:
   * Including a world/map editor
 * Bitmap font support
 * Basic collision detection
-* Basic gravity
+* Basic physics/gravity
+* Device input management
+  * Keyboard, mouse, and game controller
 * Interactive Debugging
  
