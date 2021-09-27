@@ -1,6 +1,6 @@
 ## Syntax
 _frameRate%_ = **GXFrameRate**  
-**GXFrameRate** _%frameRate_
+**GXFrameRate** _frameRate%_
 
 ## Description
 Gets or sets the current frame rate (expressed in frames-per-second or FPS).  
