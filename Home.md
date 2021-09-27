@@ -12,6 +12,8 @@ The current alpha version has support for:
 * Player management
 * Tiled map creation and management
   * Including a world/map editor
+  * Support for layered tiles
+  * Support for flat(rectangular) and isometric tiles
 * Bitmap font support
 * Basic collision detection
 * Basic physics/gravity
