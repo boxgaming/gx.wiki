@@ -8,7 +8,7 @@ _**NOTE**: This method is called automatically by the engine when GX is managing
 
 ## Examples
 _Example1_: Scale the scene to the current window size on a resize event.  
-```
+```vb
 GXSceneWindowSize _RESIZEWIDTH, _RESIZEHEIGHT
 ```
 
