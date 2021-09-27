@@ -8,7 +8,7 @@ Constrain the scene positioning using the specified mode:
 
 ## Examples
 _Example1_: Constrain the scene position to the current map.  
-```
+```vb
 GXSceneCreate 320, 200
 GXMapLoad "./my-world.gxm"
 GXSceneConstrain GXSCENE_CONSTRAIN_TO_MAP
