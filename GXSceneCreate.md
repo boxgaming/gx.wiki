@@ -11,7 +11,7 @@ _Example1_: Create a new scene 320 pixels wide and 200 pixels tall.
 
 GXSceneCreate 320, 200
 
-'$INCLUDE: 'gx.bi'
+'$INCLUDE: 'gx.bm'
 ```
 
 ## See Also
