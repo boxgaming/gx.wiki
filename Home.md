@@ -20,5 +20,5 @@ The current alpha version has support for:
 * Basic physics/gravity
 * Device input management
   * Keyboard, mouse, and game controller
-* Interactive Debugging
+* Interactive debugging
  
