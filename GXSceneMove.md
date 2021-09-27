@@ -8,7 +8,7 @@ A non-zero value for dx will move the scene by the number of pixels specified to
 
 ## Examples
 _Example1_: Move the scene left 3 pixels and down 5 pixels. 
-```
+```vb
 GXSceneMove -3, 5
 ```
 
