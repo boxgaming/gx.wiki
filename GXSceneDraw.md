@@ -8,8 +8,6 @@ This method is called automatically when GX is managing the event/game loop. Cal
 ## Examples
 _Example1_: When embedded within a QB64 [Inform](https://www.qb64.org/inform/) GUI project, draw the scene within the context of the external event loop.  
 ```vb
-'$INCLUDE: 'gx.bi'
-
 ...
 
 SUB __UI_BeforeUpdateDisplay
@@ -24,8 +22,6 @@ SUB GXOnGameEvent (e AS GXEvent)
 END SUB
 
 ...
-
-'$INCLUDE: 'gx.bm'
 ```
 
 ## See Also
