@@ -10,10 +10,11 @@ Adds a new background image to the current scene.  Multiple background images ma
 |GXBG_WRAP|Continuously wrap the background as the scene is moved horizontally.|
 
 ## Examples
-_Example1_: Add a background to the scene. 
+_Example1_: Add a background to the scene. The image of the mountain will appear fixed in the background.  The trees will move slowly relative to the map position.
 ```vb
 GXSceneCreate 320, 200
-GXBackgroundAdd "forest-bg.png", GXBG_STRETCH
+GXBackgroundAdd "mountain.png", GXBG_STRETCH
+GXBackgroundAdd "trees.png", GXBG_SCROLL
 ```
 
 ## See Also
