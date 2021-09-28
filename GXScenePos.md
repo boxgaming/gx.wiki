@@ -7,7 +7,7 @@ The default position for a scene is (0,0). Negative x and y values are valid.
 
 ## Examples
 _Example1_: Position the scene at pixel coordinates (20, 30) 
-```
+```basic
 GXScenePos 20, 30
 ```
 
