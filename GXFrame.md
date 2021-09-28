@@ -8,7 +8,7 @@ This is a frame counter that starts when GXSceneStart is called. It is initially
 ## Examples
 _Example1_: When the user presses the ESC key, wait for 180 frames and then exit the game.
 ```basic
-'$INCLUDE: 'gx.bi'
+REM $INCLUDE: 'gx.bi'
 
 DIM SHARED escPressed AS _UNSIGNED LONG
 
@@ -27,7 +27,7 @@ SUB GXOnGameEvent (e AS GXEvent)
     END SELECT
 END SUB
 
-'$INCLUDE: 'gx.bm'
+REM $INCLUDE: 'gx.bm'
 ```
 
 ## See Also
