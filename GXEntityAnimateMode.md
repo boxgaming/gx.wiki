@@ -15,10 +15,10 @@ The mode that is returned or set should be one of the following:
 ## Examples
 _Example1_: Create and animate an entity.
 ```vb
-CONST SEQ_IDLE 1
-CONST SEQ_WALK_RIGHT 2
-CONST SEQ_WALK_LEFT 3
-CONST SEQ_FIST_PUMP 4
+CONST SEQ_IDLE = 1
+CONST SEQ_WALK_RIGHT = 2
+CONST SEQ_WALK_LEFT = 3
+CONST SEQ_FIST_PUMP = 4
 
 GXSceneCreate 320, 200
 
