@@ -40,11 +40,14 @@ warhog = GXEntityCreate("img/warhog.png", 16, 16, 5)
 
 SUB GXOnGameEvent (e AS GXEvent)
     SELECT CASE e.event
+
         CASE GXEVENT_UPDATE:
+
             IF GXKeyDown(GXKEY_RIGHT) THEN
                 GXEntityVX GX("warhog"), 2
                 GXEntityAnimate GX("warhog"), SEQ_WALK_RIGHT, 10
             END IF
+
     END SELECT
 END SUB
 '$INCLUDE: 'gx.bm'
@@ -52,3 +55,6 @@ END SUB
 
 ## See Also
 [GX](GX)
+[GXEntityVX](GXEntityVX)
+[GXEntityVY](GXEntityVY)
+[GXEntityAnimate](GXEntityAnimate)
