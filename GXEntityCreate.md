@@ -1,5 +1,4 @@
-Creates a new entity.  
-In GX an entity an object that can be placed into and interact with the game world.  An entity has an x and y position, a height and width, as well as basic physics properties like velocity.  An entity is created from a spritesheet image.  Each row of the spritesheet should contain a separate animation sequence.
+Creates a new game entity.  In GX an entity an object that can be placed into and interact with the game world.  An entity has an x and y position, a height and width, as well as basic physics properties like velocity.  An entity is created from a spritesheet image.  Each row of the spritesheet should contain a separate animation sequence.
 
 ## Syntax
 _entityId%_ = **GXEntityCreate** _imageFilename$_, _width%_, _height%_, _sequenceFrames%_  
