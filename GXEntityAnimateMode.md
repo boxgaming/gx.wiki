@@ -1,8 +1,8 @@
 Gets or sets the animation mode of a specified entity.
 
 ## Syntax
-**GXEntityAnimate** _entityId%_, _mode%_  
-_mode%_ = **GXEntityAnimate**(_entityId%_)
+**GXEntityAnimateMode** _entityId%_, _mode%_  
+_mode%_ = **GXEntityAnimateMode**(_entityId%_)
 
 ## Description
 The entity is identified by the _entityId%_ parameter.  This id is returned by the [GXEntityCreate](GXEntityCreate) function or can be looked up by the [GX](GX) function.
