@@ -6,7 +6,6 @@ Stops animation of the current animation sequence.
 ## Parameters
 * Entity to animate is specified by the _entityId%_ parameter.  This id is returned by the [GXEntityCreate](GXEntityCreate) function or can be accessed by its user id by the [GX](GX) function.
 
-```vb
 ## Examples
 _Example1_: Create and animate an entity.
 ```vb
