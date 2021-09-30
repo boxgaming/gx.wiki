@@ -28,7 +28,6 @@ GXEntityAnimate warhog, SEQ_IDLE, 10
 _Example2_: Create a new entity.  When the user presses the right arrow key move the entity right. This example uses the SUB version of GXCreateEntity which requires a unique string id be specified. This uid can be used later to lookup the id of the entity.
 ```vb
 '$INCLUDE: 'gx.bi'
-
 CONST SEQ_IDLE 1
 CONST SEQ_WALK_RIGHT 2
 CONST SEQ_WALK_LEFT 3
