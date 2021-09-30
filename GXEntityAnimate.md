@@ -1,7 +1,7 @@
 Animates a specified entity.
 
 ## Syntax
-**GXEntityAnimate** _entityId%_, _seq%_, _speed%_
+**GXEntityAnimate** _entityId%_, _sequence%_, _speed%_
 
 ## Parameters
 * Entity to animate is specified by the _entityId%_ parameter.  This id is returned by the [GXEntityCreate](GXEntityCreate) function or can be accessed by its user id by the [GX](GX) function.
