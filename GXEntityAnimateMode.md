@@ -1,7 +1,7 @@
 Gets or sets the animation mode of a specified entity.
 
 ## Syntax
-**GXEntityAnimate** _entityId%_, _mode%_
+**GXEntityAnimate** _entityId%_, _mode%_ 
 _mode%_ = **GXEntityAnimate**(_entityId%_)
 
 ## Description
