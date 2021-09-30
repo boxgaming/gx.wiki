@@ -2,6 +2,7 @@ Gets or sets the "apply gravity" mode of a specified entity.
 
 ## Syntax
 **GXEntityApplyGravity** _entityId%_, _gravityFlag%_  
+  
 _gravityFlag%_ = **GXEntityApplyGravity**(_entityId%_)
 
 ## Description
