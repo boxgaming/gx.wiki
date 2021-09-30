@@ -11,9 +11,9 @@ Animates a specified entity.
 ## Examples
 _Example1_: Create and animate an entity.
 ```vb
-CONST SEQ_IDLE 1
-CONST SEQ_WALK_RIGHT 2
-CONST SEQ_WALK_LEFT 3
+CONST SEQ_IDLE = 1
+CONST SEQ_WALK_RIGHT = 2
+CONST SEQ_WALK_LEFT = 3
 
 GXSceneCreate 320, 200
 
