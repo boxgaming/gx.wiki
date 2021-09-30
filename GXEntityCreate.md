@@ -25,6 +25,30 @@ DIM SHARED warhog AS LONG
 warhog = GXEntityCreate("img/warhog.png", 16, 16, 5)
 GXEntityAnimate warhog, SEQ_IDLE, 10
 ```
+_Example2_: Create a new entity.  When the user presses the right arrow key move the entity right. This example uses the SUB version of GXCreateEntity which requires a unique string id be specified. This uid can be used later to lookup the id of the entity.
+```vb
+'$INCLUDE: 'gx.bi'
+
+CONST SEQ_IDLE 1
+CONST SEQ_WALK_RIGHT 2
+CONST SEQ_WALK_LEFT 3
+
+GXSceneCreate 320, 200
+
+DIM SHARED warhog AS LONG
+warhog = GXEntityCreate("img/warhog.png", 16, 16, 5)
+
+SUB GXOnGameEvent (e AS GXEvent)
+    SELECT CASE e.event
+        CASE GXEVENT_UPDATE:
+            IF GXKeyDown(GXKEY_RIGHT) THEN
+                GXEntityVX GX("warhog"), 2
+                GXEntityAnimate GX("warhog"), SEQ_WALK_RIGHT, 10
+            END IF
+    END SELECT
+END SUB
+'$INCLUDE: 'gx.bm'
+```
 
 ## See Also
 [GX](GX)
