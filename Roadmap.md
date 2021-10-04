@@ -22,6 +22,7 @@ Here's a summary of the things we're planning to add to the system.  At this poi
   * Initially target the following map types:
     * Orthagonal
     * Isometric (Staggered-Only)
+* Create custom format export (in Javascript) to allow Tiled to save maps in GX format (*.gxm).
 
 ## Effects
 * Fade In, Out
