@@ -9,6 +9,7 @@
 ## Entities
 * Animation
   * Make animation set to play a sequence of animations
+  * Fire animation complete event when non-looping animation has reached the last frame.
 * Add ability to load and save entity definitions to a file
 
 ## Map Editor
