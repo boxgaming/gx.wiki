@@ -1,6 +1,6 @@
 ## Backgrounds
 * Add support for vertical scrolling
-* Add support for background wrapping
+* Add support for background wrapping (maybe already there?)
 
 ## Physics Engine
 * Externalize simple physics engine to separate module
