@@ -15,3 +15,13 @@
 * Tilesets
   * Add ability to export and import tilesets from an external file
     * This should preserve all tile animations
+
+## Effects
+* Fade In, Out
+  * Fade to black or white
+  * Fade to specific opacity (0-255)
+  * Specify speed of fade in FPS
+  * Fade entire scene
+  * Fade specific entity
+  * Fade background
+    * All or a specific one
