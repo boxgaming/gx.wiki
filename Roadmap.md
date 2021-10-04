@@ -1,3 +1,5 @@
+Here's a summary of the things we're planning to add to the system.  At this point this is just a centralized location for notes about outstanding features.  It has not yet been organized into a projected release schedule.
+
 ## Backgrounds
 * Add support for vertical scrolling
 * Add support for background wrapping (maybe already there?)
