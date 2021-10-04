@@ -18,6 +18,10 @@ Here's a summary of the things we're planning to add to the system.  At this poi
 * Tilesets
   * Add ability to export and import tilesets from an external file
     * This should preserve all tile animations
+* Add ability to import maps created in [Tiled](https://www.mapeditor.org/) Map Editor (TMX Format)
+  * Initially target the following map types:
+    * Orthagonal
+    * Isometric (Staggered-Only)
 
 ## Effects
 * Fade In, Out
