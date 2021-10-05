@@ -11,7 +11,7 @@ Here's a summary of the things we're planning to add to the system.  At this poi
 ## Entities
 * Animation
   * Make animation set to play a sequence of animations
-  * Fire animation complete event when non-looping animation has reached the last frame.
+  * ~~Fire animation complete event when non-looping animation has reached the last frame.~~
 * Add ability to load and save entity definitions to a file
 
 ## Map Editor
