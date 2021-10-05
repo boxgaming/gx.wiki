@@ -24,6 +24,11 @@ Here's a summary of the things we're planning to add to the system.  At this poi
     * Isometric (Staggered-Only)
 * Create custom format export (in Javascript) to allow Tiled to save maps in GX format (*.gxm).
 
+## Isometric map support
+* Change tile sizing to use vertical height instead of actual tile image height in determining the size and placement of tiles. 
+  * __This should simplify a lot of the math and logic.__
+  * __It will also make it more easily compatible with other editors.__
+
 ## Effects
 * Fade In, Out
   * Fade to black or white
