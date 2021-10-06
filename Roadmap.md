@@ -2,7 +2,7 @@ Here's a summary of the things we're planning to add to the system.  At this poi
 
 ## Backgrounds
 * Add support for vertical scrolling
-* Add support for background wrapping (maybe already there?)
+* ~~Add support for background wrapping (maybe already there?)~~
 
 ## Physics Engine
 * Externalize simple physics engine to separate module
