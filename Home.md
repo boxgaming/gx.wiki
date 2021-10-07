@@ -14,7 +14,7 @@ The current alpha version has support for:
   * Including a world/map editor
   * Support for layered tiles
   * Support for animated tiles
-  * Support for flat(rectangular) as well as isometric tilesets
+  * Support for orthogonal and isometric tilesets
 * Bitmap font support
 * Basic collision detection
 * Basic physics/gravity
