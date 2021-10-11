@@ -1,5 +1,5 @@
 [[Getting Started]]  
-[[The Scene]]  
+[[Basic Concepts]]  
 Entities  
 Maps  
 Collision Detection  
