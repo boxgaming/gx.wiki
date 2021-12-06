@@ -7,4 +7,4 @@ Download the latest release [here](https://github.com/boxgaming/gx/releases).  U
 ## Try it out
 Go to the samples directory and open one of the samples in QB64.  Press F5 to run the sample.
 
-When you're ready to learn more, check out the (Basic Concepts) page for an overview of the engine.
+When you're ready to learn more, check out the [[Basic Concepts]] page for an overview of the engine.
