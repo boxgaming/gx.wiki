@@ -11,9 +11,10 @@ First, we need to include the GX engine code:
 This will include all of the GX game data structures and methods that we will need to build our game.  All of our specific game code will be added between these two include statements.
 
 Next, we need to define our game event method.  The GX engine will call this method for all events that occur in the game... more on this later.
+```vb
 '$Include: '../../gx/gx.bi'
 
 Sub GXOnGameEvent (e As GXEvent)
 End Sub
 '$Include: '../../gx/gx.bm'
-
+```
