@@ -1,7 +1,7 @@
 [[Getting Started]]  
 [[Basic Concepts]]  
-Backgrounds  
 Tutorial  
+Backgrounds  
 Entities  
 Maps  
 Collision Detection  
