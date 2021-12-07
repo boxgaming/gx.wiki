@@ -22,6 +22,8 @@ warhog = GXEntityCreate("img/warhog.png", 16, 16, 5)
 GXEntityAnimateMode warhog, GXANIMATE_SINGLE
 GXEntityAnimate warhog, SEQ_FIST_PUMP, 10
 
+GXSceneStart
+
 SUB GXOnGameEvent (e as GXEvent)
     SELECT CASE e.event
 
