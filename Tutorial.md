@@ -18,3 +18,27 @@ Sub GXOnGameEvent (e As GXEvent)
 End Sub
 '$Include: '../../gx/gx.bm'
 ```
+## Setting the Scene
+Now we need to create our scene with [[GXSceneCreate]].  This is usually the first step in the setup of our game.  Let's create a new scene that is 320 pixels by 200 pixels.
+```vb
+'$Include: '../../gx/gx.bi'
+
+GXSceneCreate 320, 200
+
+Sub GXOnGameEvent (e As GXEvent)
+End Sub
+'$Include: '../../gx/gx.bm'
+```
+Ok, so we have our scene created, now let's put something in there to look at.  How about a little player character?  That's a great suggestion, let's create a new little player guy using a spritesheet asset from the overworld sample using the GXEntityCreate function:
+```vb
+'$Include: '../../gx/gx.bi'
+
+GXSceneCreate 320, 200
+Dim player As Long
+player = GXEntityCreate("../../samples/overworld/img/character.png", 10, 16, 4)
+
+Sub GXOnGameEvent (e As GXEvent)
+End Sub
+'$Include: '../../gx/gx.bm'
+```
+The first parameter specifies the spritesheet to use for the entity image.  In this case we are using the character.png file:
