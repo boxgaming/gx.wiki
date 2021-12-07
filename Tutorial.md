@@ -18,7 +18,7 @@ Sub GXOnGameEvent (e As GXEvent)
 End Sub
 '$Include: '../../gx/gx.bm'
 ```
-## Setting the Scene
+### Setting the Scene
 Now we need to create our scene with [[GXSceneCreate]].  This is usually the first step in the setup of our game.  Let's create a new scene that is 320 pixels by 200 pixels.
 ```vb
 '$Include: '../../gx/gx.bi'
