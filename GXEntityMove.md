@@ -4,7 +4,7 @@ Move the specified entity relative to its current position.
 **GXEntityMove** _entityId%_, _dx%_, _dy%_
 
 ## Parameters
-* Entity for which the animation frame will be advanced is specified by the _entityId%_ parameter.  This id is returned by the [GXEntityCreate](GXEntityCreate) function or can be accessed by its user id by the [GX](GX) function. 
+* Entity to move is specified by the _entityId%_ parameter.  This id is returned by the [[GXEntityCreate]] function or can be accessed by its user id by the [[GX]] function. 
 * The number of pixels to move the entity horizontally from is current position is specified by the _dx%_ parameter. A positive value will move the entity to the right.  A negative value will move the entity to the left.
 * The number of pixels to move the entity vertically from is current position is specified by the _dy%_ parameter. A positive value will move the entity down.  A negative value will move the entity up.
 
