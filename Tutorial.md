@@ -29,16 +29,18 @@ Sub GXOnGameEvent (e As GXEvent)
 End Sub
 '$Include: '../../gx/gx.bm'
 ```
-Ok, so we have our scene created, now let's put something in there to look at.  How about a little player character?  That's a great suggestion, let's create a new little player guy using a spritesheet asset from the overworld sample using the GXEntityCreate function:
+Ok, so we have our scene created, now let's put something in there to look at.  How about a little player character?  That's a great suggestion, let's create a new little player guy using a spritesheet asset from the overworld sample using the [[GXEntityCreate]] function:
 ```vb
 '$Include: '../../gx/gx.bi'
 
 GXSceneCreate 320, 200
 Dim player As Long
-player = GXEntityCreate("../../samples/overworld/img/character.png", 10, 16, 4)
+player = GXEntityCreate("../../samples/overworld/img/character.png", 16, 20, 4)
 
 Sub GXOnGameEvent (e As GXEvent)
 End Sub
 '$Include: '../../gx/gx.bm'
 ```
-The first parameter specifies the spritesheet to use for the entity image.  In this case we are using the character.png file:
+The first parameter specifies the spritesheet to use for the entity image.  In this case we are using the character.png file:  
+<img src="https://github.com/boxgaming/gx/raw/main/samples/overworld/img/character.png" width="128" height="160"/>  
+The next two parameters define the size of the entity.  In this case our character is 16 pixels wide and 20 pixels tall.  As we can see from the spritesheet each animation sequence for the character has four frames of animation.  This is passed in as the final parameter to our [[GXEntityCreate]] function.
