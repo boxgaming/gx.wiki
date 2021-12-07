@@ -1,6 +1,6 @@
 [[Getting Started]]  
 [[Basic Concepts]]  
-Backgrounds
+Backgrounds  
 Tutorial  
 Entities  
 Maps  
