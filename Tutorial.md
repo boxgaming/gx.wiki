@@ -69,3 +69,16 @@ Sweet, so now our little player character is facing forward and more or less cen
 ```vb
 GXFullScreen GX_TRUE
 ```
+
+### Making it Interactive
+It's not really a game unless we can interact with it, right?  So let's look at handling some events.  We'll start simple and provide a way to exit the game when the user presses the Escape key.  To do this we will need to add some logic to handle the UPDATE event in our GXOnGameEvent method.  Add the following to the GXOnGameEvent method:
+```vb
+...
+Sub GXOnGameEvent (e As GXEvent)
+    Select Case e.event
+        Case GXEVENT_UPDATE:
+            If GXKeyDown(GXKEY_ESC) Then GXSceneStop
+    End Select
+End Sub
+```
+The example here is using a Select statement so we can expand this to handle multiple events that the engine will be sending our game.  The UPDATE event is fired at the beginning of every frame of the game loop.  This allows us to do things like detect player input and move non-player characters in the game. Now when we run the application we can see that if we press the Escape key that we see the standard QBasic end of program message:
