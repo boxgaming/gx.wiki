@@ -7,6 +7,6 @@ Entities
 Maps  
 Collision Detection  
 Fonts  
-GX Map Maker  
+Map Maker  
 [[Roadmap]]  
 [[FAQ]]
