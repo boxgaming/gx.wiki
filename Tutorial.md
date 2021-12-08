@@ -64,4 +64,4 @@ Sub GXOnGameEvent (e As GXEvent)
 End Sub
 '$Include: '../../gx/gx.bm'
 ```
-
+![](https://github.com/boxgaming/gx/raw/main/project/wiki/tutorial-02.png)
