@@ -178,3 +178,19 @@ Sub HandlePlayerControls
 End Sub
 '$Include: '../../gx/gx.bm'
 ```
+Now just look at that little guy walking around! He can even walk in and out of the scene. Ok so now you just need to think about a catchy title like "Walking Alone in the Dark!" and start making your itch.io page...  What's that?  You think it needs more content?  Ok, then let's talk about maps...
+
+### Maps
+Since you don't want to just walk around in the dark perhaps we should load a tile-based map to create an interesting environment for our game.  Maps can be created with the GX [[Map Maker]] application that is included with the engine.  For this example, let's use a map that already exists in our samples directory.  We just need to add a call to the [[GXMapLoad]] method to load the map into our game:
+```vb
+...
+GXSceneCreate 320, 180
+GXSceneScale 2
+GXMapLoad "../../samples/overworld/map/overworld.gxm"
+
+Dim Shared player As Long
+player = GXEntityCreate("../../samples/overworld/img/character.png", 16, 20, 4)
+GXEntityPos player, 150, 80
+GXEntityFrameSet player, 3, 1
+...
+```
