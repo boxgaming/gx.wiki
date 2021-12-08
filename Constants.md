@@ -20,9 +20,11 @@
 - GXANIMATE_SINGLE
 
 ### Background Modes
-- GXBG_STRETCH
-- GXBG_SCROLL
-- GXBG_WRAP
+|Mode|Description|
+|----|-----------|
+|GXBG_STRETCH|Stretch the background image to the size of the scene.|
+|GXBG_SCROLL|Fit the height of the background image to the size of the screen.  Scroll the horizontal position relative to the position on the map.|
+|GXBG_WRAP|Continuously wrap the background as the scene is moved horizontally.|
 
 ### Scene Follow Entity Modes
 |Mode |Description|
