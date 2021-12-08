@@ -19,7 +19,7 @@ End Sub
 '$Include: '../../gx/gx.bm'
 ```
 ### Setting the Scene
-Now we need to create our scene with [[GXSceneCreate]].  This is usually the first step in the setup of our game.  Let's create a new scene that is 320 pixels by 200 pixels.
+Now we need to create our scene with [[GXSceneCreate]].  This is usually the first step in the setup of our game.  Let's create a new scene that is 320 pixels by 180 pixels.
 ```vb
 '$Include: '../../gx/gx.bi'
 GXSceneCreate 320, 180
@@ -46,7 +46,7 @@ The next two parameters define the size of the entity.  In this case our charact
 ### First Run
 We're almost ready to run our game.  Let's add a call to [[GXSceneStart]] to start the game loop.  (If you haven't saved your .bas file now would be a good time to do so.)  Then press F5 to compile and run the game.  This will launch a new window with our game running:  
 ![](https://github.com/boxgaming/gx/raw/main/project/wiki/tutorial-01.png)  
-Ok, so not much to see here yet, but we have our 320x200 scene with our little player guy.  Since we haven't given him any positioning yet he has defaulted to (0,0) which is the same as our default scene location, so he is appearing in the upper left corner.  We haven't added any event handling yet, so we'll just have to end the game by clicking the close window button.
+Ok, so not much to see here yet, but we have our 320x180 scene with our little player guy.  Since we haven't given him any positioning yet he has defaulted to (0,0) which is the same as our default scene location, so he is appearing in the upper left corner.  We haven't added any event handling yet, so we'll just have to end the game by clicking the close window button.
 
 Also, it's pretty small.  Kind of hard to see that little guy.  Let's make it bigger so we can see it better.  We'll add a call to the [[GXSceneScale]] method to scale the display up to a larger size.  Let's also change the starting position of our little guy to a more interesting location with [[GXEntityPos]] and make him face forward by changing the current animation frame with [[GXEntityFrameSet]].
 ```vb
