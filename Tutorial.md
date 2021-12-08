@@ -32,7 +32,7 @@ Ok, so we have our scene created, now let's put something in there to look at.  
 ```vb
 '$Include: '../../gx/gx.bi'
 GXSceneCreate 320, 180
-Dim player As Long
+Dim Shared player As Long
 player = GXEntityCreate("../../samples/overworld/img/character.png", 16, 20, 4)
 
 Sub GXOnGameEvent (e As GXEvent)
@@ -53,7 +53,7 @@ Also, it's pretty small.  Kind of hard to see that little guy.  Let's make it bi
 '$Include: '../../gx/gx.bi'
 GXSceneCreate 320, 180
 GXSceneScale 2
-Dim player As Long
+Dim Shared player As Long
 player = GXEntityCreate("../../samples/overworld/img/character.png", 16, 20, 4)
 GXEntityPos player, 150, 80
 GXEntityFrameSet player, 3, 1
@@ -89,4 +89,92 @@ If you wish to have the game exit immediately after the scene stops add a call t
 GXSceneStart
 System
 ...
+```
+
+### Player Movement
+Ok, now that we know how to detect input events, let's add some code to move our player character around on the screen when the user presses the arrow keys.  We'll create a new method to handle the player controls and call it from the UPDATE section in our GXOnGameEvent method:
+```vb
+...
+Sub GXOnGameEvent (e As GXEvent)
+    Select Case e.event
+        Case GXEVENT_UPDATE:
+            If GXKeyDown(GXKEY_ESC) Then GXSceneStop
+            HandlePlayerControls
+    End Select
+End Sub
+
+Sub HandlePlayerControls
+    If GXKeyDown(GXKEY_DOWN) Then
+        GXEntityVX player, 0
+        GXEntityVY player, 25
+
+    ElseIf GXKeyDown(GXKEY_UP) Then
+        GXEntityVX player, 0
+        GXEntityVY player, -25
+
+    ElseIf GXKeyDown(GXKEY_RIGHT) Then
+        GXEntityVX player, 25
+        GXEntityVY player, 0
+
+    ElseIf GXKeyDown(GXKEY_LEFT) Then
+        GXEntityVX player, -25
+        GXEntityVY player, 0
+
+    Else
+        GXEntityVX player, 0
+        GXEntityVY player, 0
+    End If
+End Sub
+'$Include: '../../gx/gx.bm'
+```
+In this method we detect whether one of the arrow keys is currently being pressed.  If so, we set the player character's horizontal and vertical movement (velocity) accordingly using the [[GXEntityVX]] and [[GXEntityVY]] methods.  In this example we are using 25 pixels per second.  If no directional keys are being pressed we set both horizontal and vertical movement to zero to stop the player movement.
+
+### Animation
+Great, so now we are moving our character around in the scene.  So fun, right?  Wheeeee! Wait, what's that?  The player seems to just be sliding around the screen without changing direction or seeming to move his feet at all?  Well let's add it some entity animations then!
+
+Ok, let's look back at our character spritesheet for a minute:  
+<img src="https://github.com/boxgaming/gx/raw/main/samples/overworld/img/character.png" width="128" height="160"/>  
+So we can see that there are animation frames defined for each direction the character can move.  When we create a character in GX the animation sequence is identified by the row of images that make up that sequence.  In our example above, the first row has the walk right animation, the second row has the walk left animation, the third row has the walk down animation and the fourth row has the walk up animation. Let's add some constants to our game to keep track of this.
+```vb
+'$Include: '../../gx/gx.bi'
+Const RIGHT = 1
+Const LEFT = 2
+Const DOWN = 3
+Const UP = 4
+
+GXSceneCreate 320, 180
+GXSceneScale 2
+...
+```
+Now let's update our HandlePlayerControls method to animate the character with the appropriate sequence when the directional keys are pressed.  We'll use the [[GXEntityAnimate]] method to set the animation sequence and speed (in frames per second) when a direction key is down and [[GXEntityAnimateStop]] when no key is pressed to stop the animation.
+```vb
+...
+Sub HandlePlayerControls
+    If GXKeyDown(GXKEY_DOWN) Then
+        GXEntityVX player, 0
+        GXEntityVY player, 40
+        GXEntityAnimate player, DOWN, 10
+
+    ElseIf GXKeyDown(GXKEY_UP) Then
+        GXEntityVX player, 0
+        GXEntityVY player, -40
+        GXEntityAnimate player, UP, 10
+
+    ElseIf GXKeyDown(GXKEY_RIGHT) Then
+        GXEntityVX player, 40
+        GXEntityVY player, 0
+        GXEntityAnimate player, RIGHT, 10
+
+    ElseIf GXKeyDown(GXKEY_LEFT) Then
+        GXEntityVX player, -40
+        GXEntityVY player, 0
+        GXEntityAnimate player, LEFT, 10
+
+    Else
+        GXEntityVX player, 0
+        GXEntityVY player, 0
+        GXEntityAnimateStop player
+    End If
+End Sub
+'$Include: '../../gx/gx.bm'
 ```
