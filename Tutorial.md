@@ -64,8 +64,8 @@ Sub GXOnGameEvent (e As GXEvent)
 End Sub
 '$Include: '../../gx/gx.bm'
 ```
+![](https://github.com/boxgaming/gx/raw/main/project/wiki/tutorial-02.png)  
 Sweet, so now our little player character is facing forward and more or less centered on the screen.  And we can see everything a little better at 2X scale.  You can experiment when setting different scaling to get the size you like best.  If you'd like the game to run in full screen mode then replace the call to [[GXSceneScale]] with a call to [[GXFullScreen]]:
 ```vb
 GXFullScreen GX_TRUE
 ```
-![](https://github.com/boxgaming/gx/raw/main/project/wiki/tutorial-02.png)
