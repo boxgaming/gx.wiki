@@ -2,7 +2,7 @@
 This tutorial will walk you step by step through the basics of creating a game in GX!  If you haven't already downloaded the latest version of GX, check out the [[Getting Started]] page.  To prepare for this tutorial, create a new folder for your game in the projects folder where you installed GX.  Name it something creative like "tutorial1".  Then fire up QB64!
 
 ### GX Setup
-First, we need to include the GX engine code:
+First, we need to [include](http://www.qb64.org/wiki/$INCLUDE) the GX engine code:
 ```vb
 '$Include: '../../gx/gx.bi'
 
@@ -65,7 +65,7 @@ End Sub
 '$Include: '../../gx/gx.bm'
 ```
 ![](https://github.com/boxgaming/gx/raw/main/project/wiki/tutorial-02.png)  
-Nice, now our little player character is facing forward and more or less centered on the screen.  And we can see everything a little better at 2X scale.  You can experiment when setting different scaling to get the size you like best.  If you'd like the game to run in full screen mode then replace the call to [[GXSceneScale]] with a call to [[GXFullScreen]]:
+Nice! Now our little player character is facing forward and more or less centered on the screen.  And we can see everything a little better at 2X scale.  You can experiment when setting different scaling to get the size you like best.  If you'd like the game to run in full screen mode then replace the call to [[GXSceneScale]] with a call to [[GXFullScreen]]:
 ```vb
 GXFullScreen GX_TRUE
 ```
