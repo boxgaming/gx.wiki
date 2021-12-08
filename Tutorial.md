@@ -55,7 +55,7 @@ GXSceneCreate 320, 180
 GXSceneScale 2
 Dim player As Long
 player = GXEntityCreate("../../samples/overworld/img/character.png", 16, 20, 4)
-GXEntityPos player, 150, 90
+GXEntityPos player, 150, 80
 GXEntityFrameSet player, 3, 1
 
 GXSceneStart
