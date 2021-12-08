@@ -44,7 +44,7 @@ The first parameter specifies the spritesheet to use for the entity image.  In t
 The next two parameters define the size of the entity.  In this case our character is 16 pixels wide and 20 pixels tall.  As we can see from the spritesheet each animation sequence for the character has four frames of animation.  This is passed in as the final parameter to our [[GXEntityCreate]] function.
 
 ### First Run
-We're almost ready to run our game.  Let's add a call to GXSceneStart to start the game loop.  If you haven't saved your .bas file now would be a good time to do so.  Then press F5 to compile and run the game.  This will launch a new window with our game running:  
+We're almost ready to run our game.  Let's add a call to [[GXSceneStart]] to start the game loop.  If you haven't saved your .bas file now would be a good time to do so.  Then press F5 to compile and run the game.  This will launch a new window with our game running:  
 ![](https://github.com/boxgaming/gx/raw/main/project/wiki/tutorial-01.png)  
 Ok, so not much to see here yet, but we have our 320x200 scene with our little player guy.  Since we haven't given him any positioning yet he has defaulted to (0,0) which is the same as our default scene location, so he is appearing in the upper left corner.  We haven't added any event handling yet, so we'll just have to end the game by clicking the close window button.
 
