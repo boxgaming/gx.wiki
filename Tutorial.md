@@ -52,7 +52,7 @@ Also, it's pretty small.  Kind of hard to see that little guy.  Let's make it bi
 ```vb
 '$Include: '../../gx/gx.bi'
 GXSceneCreate 320, 200
-GXSceneScale 4
+GXSceneScale 2
 Dim player As Long
 player = GXEntityCreate("../../samples/overworld/img/character.png", 16, 20, 4)
 GXEntityPos player, 150, 90
