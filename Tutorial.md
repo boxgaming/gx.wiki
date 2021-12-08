@@ -82,3 +82,4 @@ Sub GXOnGameEvent (e As GXEvent)
 End Sub
 ```
 The example here is using a Select statement so we can expand this to handle multiple events that the engine will be sending our game.  The UPDATE event is fired at the beginning of every frame of the game loop.  This allows us to do things like detect player input and move non-player characters in the game. Now when we run the application we can see that if we press the Escape key that we see the standard QBasic end of program message:
+![](https://github.com/boxgaming/gx/raw/main/project/wiki/tutorial-03.png)  
