@@ -134,7 +134,7 @@ Great, so now we are moving our character around in the scene.  So fun, right?  
 
 Ok, let's look back at our character spritesheet for a minute:  
 <img src="https://github.com/boxgaming/gx/raw/main/samples/overworld/img/character.png" width="128" height="160"/>  
-So we can see that there are animation frames defined for each direction the character can move.  When we create a character in GX the animation sequence is identified by the row of images that make up that sequence.  In our example above, the first row has the walk right animation, the second row has the walk left animation, the third row has the walk down animation and the fourth row has the walk up animation. Let's add some constants to our game to keep track of this.
+So we can see that there are animation frames defined for each direction the character can move.  When we create an entity in GX the animation sequence is identified by the row of images that make up that sequence.  In our example above, the first row has the walk right animation, the second row has the walk left animation, the third row has the walk down animation and the fourth row has the walk up animation. Let's add some constants to our game to keep track of this.
 ```vb
 '$Include: '../../gx/gx.bi'
 Const RIGHT = 1
