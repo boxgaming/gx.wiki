@@ -22,7 +22,7 @@ End Sub
 Now we need to create our scene with [[GXSceneCreate]].  This is usually the first step in the setup of our game.  Let's create a new scene that is 320 pixels by 200 pixels.
 ```vb
 '$Include: '../../gx/gx.bi'
-GXSceneCreate 320, 200
+GXSceneCreate 320, 180
 
 Sub GXOnGameEvent (e As GXEvent)
 End Sub
@@ -31,7 +31,7 @@ End Sub
 Ok, so we have our scene created, now let's put something in there to look at.  How about a little player character?  That's a great suggestion, let's create a new little player guy using a spritesheet asset from the overworld sample using the [[GXEntityCreate]] function:
 ```vb
 '$Include: '../../gx/gx.bi'
-GXSceneCreate 320, 200
+GXSceneCreate 320, 180
 Dim player As Long
 player = GXEntityCreate("../../samples/overworld/img/character.png", 16, 20, 4)
 
@@ -51,7 +51,7 @@ Ok, so not much to see here yet, but we have our 320x200 scene with our little p
 Also, it's pretty small.  Kind of hard to see that little guy.  Let's make it bigger so we can see it better.  We'll add a call to the [[GXSceneScale]] method to scale the display up to a larger size.  Let's also change the starting position of our little guy to a more interesting location with [[GXEntityPos]] and make him face forward by changing the current animation frame with [[GXEntityFrameSet]].
 ```vb
 '$Include: '../../gx/gx.bi'
-GXSceneCreate 320, 200
+GXSceneCreate 320, 180
 GXSceneScale 2
 Dim player As Long
 player = GXEntityCreate("../../samples/overworld/img/character.png", 16, 20, 4)
