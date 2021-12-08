@@ -195,7 +195,7 @@ GXEntityFrameSet player, 3, 1
 ...
 ```
 ![](https://github.com/boxgaming/gx/raw/main/project/wiki/tutorial-04.png)  
-Now we're talking! This is really starting to look like a game now! But we seem to be stuck here, we can't explore the rest of the map.  We need the scene to move so that we don't just walk out of frame.
+Now we're talking! This is really starting to look like a game! But we seem to be stuck here, we can't explore the rest of the map.  We need the scene to move so that we don't just walk out of frame.
 
 ### Exploring the World
 We can tell GX to keep the scene centered on our player character by using the [[GXSceneFollowEntity]] method.  We will just need to tell it what entity to follow (which will be our player character) and the follow mode to use.  In this case we will use the option that will center the view on the specified entity:
