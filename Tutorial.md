@@ -228,6 +228,7 @@ GXSceneStart
 Now when we get close to the edge of the map the scene will stop moving with the player in that direction.
 ![](https://github.com/boxgaming/gx/raw/main/project/wiki/tutorial-06.png)  
 
+### We Made a Game!
 Congratulations, you've finished the first GX tutorial and you've got a great little start to a game with less than 60 lines of code!  Check back here for more tutorials to come that will cover collision detection, sound, game controller input and more.  In the meantime, check out the samples directory for more examples.
 
 Here is the completed tutorial code:
