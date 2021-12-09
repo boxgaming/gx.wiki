@@ -214,3 +214,79 @@ GXSceneStart
 Awesome, now we can explore the world.  But, now we have a new challenge.  Our player character can walk right off the map.
 ![](https://github.com/boxgaming/gx/raw/main/project/wiki/tutorial-05.png)  
 We really only want to follow the player unless he gets to the edge of the map.  We can do this by adding a scene constraint with the [[GXSceneConstrain]] method.
+```vb
+Dim Shared player As Long
+player = GXEntityCreate("../../samples/overworld/img/character.png", 16, 20, 4)
+GXEntityPos player, 150, 80
+GXEntityFrameSet player, 3, 1
+
+GXSceneFollowEntity player, GXSCENE_FOLLOW_ENTITY_CENTER
+GXSceneConstrain GXSCENE_CONSTRAIN_TO_MAP
+
+GXSceneStart
+```
+Now when we get close to the edge of the map the scene will stop moving with the player in that direction.
+![](https://github.com/boxgaming/gx/raw/main/project/wiki/tutorial-06.png)  
+
+Congratulations, you've finished the first GX tutorial and you've got a great little start to a game with less than 60 lines of code!  Check back here for more tutorials to come that will cover collision detection, sound, game controller input and more.
+
+Here is the completed tutorial code:
+```vb
+'$Include: '../../gx/gx.bi'
+Const RIGHT = 1
+Const LEFT = 2
+Const DOWN = 3
+Const UP = 4
+
+GXSceneCreate 320, 180
+GXSceneScale 2
+GXMapLoad "../../samples/overworld/map/overworld.gxm"
+
+Dim Shared player As Long
+player = GXEntityCreate("../../samples/overworld/img/character.png", 16, 20, 4)
+GXEntityPos player, 150, 80
+GXEntityFrameSet player, 3, 1
+
+GXSceneFollowEntity player, GXSCENE_FOLLOW_ENTITY_CENTER
+GXSceneConstrain GXSCENE_CONSTRAIN_TO_MAP
+
+GXSceneStart
+
+Sub GXOnGameEvent (e As GXEvent)
+    Select Case e.event
+        Case GXEVENT_UPDATE:
+            If GXKeyDown(GXKEY_ESC) Then GXSceneStop
+            HandlePlayerControls
+    End Select
+End Sub
+
+Sub HandlePlayerControls
+    If GXKeyDown(GXKEY_DOWN) Then
+        GXEntityVX player, 0
+        GXEntityVY player, 40
+        GXEntityAnimate player, DOWN, 10
+
+    ElseIf GXKeyDown(GXKEY_UP) Then
+        GXEntityVX player, 0
+        GXEntityVY player, -40
+        GXEntityAnimate player, UP, 10
+
+    ElseIf GXKeyDown(GXKEY_RIGHT) Then
+        GXEntityVX player, 40
+        GXEntityVY player, 0
+        GXEntityAnimate player, RIGHT, 10
+
+    ElseIf GXKeyDown(GXKEY_LEFT) Then
+        GXEntityVX player, -40
+        GXEntityVY player, 0
+        GXEntityAnimate player, LEFT, 10
+
+    Else
+        GXEntityVX player, 0
+        GXEntityVY player, 0
+        GXEntityAnimateStop player
+    End If
+End Sub
+'$Include: '../../gx/gx.bm'
+```
+
