@@ -1,12 +1,13 @@
 [[Getting Started]]  
-[[Basic Concepts]]  
+[[Basic Concepts]]
+- The Scene  
+- Backgrounds  
+- Entities  
+- Maps  
+- Collision Detection  
+- Fonts
+
 [[Tutorial]]  
-The Scene  
-Backgrounds  
-Entities  
-Maps  
-Collision Detection  
-Fonts  
 Map Maker  
 [[Roadmap]]  
 [[FAQ]]
