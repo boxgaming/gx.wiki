@@ -211,3 +211,6 @@ GXSceneFollowEntity player, GXSCENE_FOLLOW_ENTITY_CENTER
 GXSceneStart
 ...
 ```
+Awesome, now we can explore the world.  But, now we have a new challenge.  Our player character can walk right off the map.
+![](https://github.com/boxgaming/gx/raw/main/project/wiki/tutorial-05.png)  
+We really only want to follow the player unless he gets to the edge of the map.  We can do this by adding a scene constraint with the [[GXSceneConstrain]] method.
