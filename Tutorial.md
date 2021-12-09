@@ -130,7 +130,7 @@ End Sub
 In this method we detect whether one of the arrow keys is currently being pressed.  If so, we set the player character's horizontal and vertical movement (velocity) accordingly using the [[GXEntityVX]] and [[GXEntityVY]] methods.  In this example we are using 25 pixels per second.  If no directional keys are being pressed we set both horizontal and vertical movement to zero to stop the player movement.
 
 ### Animation
-Great, so now we are moving our character around in the scene.  So fun, right?  Wheeeee! Wait, what's that?  The player seems to just be sliding around the screen without changing direction or seeming to move his feet at all?  Well let's add it some entity animations then!
+Great, so now we are moving our character around in the scene.  So fun, right?  Wheeeee! Wait, what's that?  The player seems to just be sliding around the screen without changing direction or moving his feet at all?  Well let's add it some entity animations then!
 
 Ok, let's look back at our character spritesheet for a minute:  
 <img src="https://github.com/boxgaming/gx/raw/main/samples/overworld/img/character.png" width="128" height="160"/>  
