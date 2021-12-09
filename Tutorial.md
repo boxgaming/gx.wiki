@@ -41,7 +41,7 @@ End Sub
 ```
 The first parameter specifies the spritesheet to use for the entity image.  In this case we are using the character.png file:  
 <img src="https://github.com/boxgaming/gx/raw/main/samples/overworld/img/character.png" width="128" height="160"/>  
-The next two parameters define the size of the entity.  In this case our character is 16 pixels wide and 20 pixels tall.  As we can see from the spritesheet each animation sequence for the character has four frames of animation.  This is passed in as the final parameter to our [[GXEntityCreate]] function.
+The next two parameters define the size of the entity.  Our character is 16 pixels wide and 20 pixels tall.  As we can see from the spritesheet each animation sequence for the character has four frames of animation.  This is passed in as the final parameter to our [[GXEntityCreate]] function.
 
 ### First Run
 We're almost ready to run our game.  Let's add a call to [[GXSceneStart]] to start the game loop.  (If you haven't saved your .bas file now would be a good time to do so.)  Then press F5 to compile and run the game.  This will launch a new window with our game running:  
