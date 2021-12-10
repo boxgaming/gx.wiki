@@ -7,6 +7,8 @@ The GX Map Maker currently supports:
 - Support for orthogonal and isometric tilesets
 
 ## User Interface
+![](https://github.com/boxgaming/gx/raw/main/project/wiki/mm-02.png)
+
 ## Creating a New Map
 Select the New option from the File Menu.  This will load the new map dialog.
 
