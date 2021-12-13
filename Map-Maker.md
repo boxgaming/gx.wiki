@@ -9,7 +9,11 @@ The GX Map Maker currently supports:
 ## User Interface
 ![](https://github.com/boxgaming/gx/raw/main/project/wiki/mm-02.png)  
 ### Main Menu
-The main application functions are accessible via the Main Menu.  The File menu provides the ability to open, save and create new maps.  The Map menu provides the ability to set the zoom level of the map view (Canvas) and resize the current map.  The Tileset menu provides the ability to set the zoom level of the tileset view and replace the current tileset image.
+The main application functions are accessible via the Main Menu.  
+- The File menu provides the ability to open, save and create new maps.  
+- The Map menu provides the ability to set the zoom level of the map view (Canvas) and resize the current map.  
+- The Tileset menu provides the ability to set the zoom level of the tileset view and replace the current tileset image.
+- The Help menu provides a quick link to view this reference as well as version information.
 
 ### Title Bar
 The title bar displays the name of the currently loaded map.  If this is a new map that has not been saved, "&lt;New Map&gt;" will appear here.
