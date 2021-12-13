@@ -1,5 +1,5 @@
 ## Let's Make a Game!
-This tutorial will walk you step-by-step through the basics of creating a game in GX!  If you haven't already downloaded the latest version of GX, check out the [[Getting Started]] page.  To prepare for this tutorial, create a new folder for your game in the "games" folder where you installed GX.  Name it something creative like "tutorial1".  Then fire up QB64!
+This tutorial will walk you step-by-step through the basics of creating a game in GX!  If you haven't already downloaded the latest version of GX, check out the [[Getting Started]] page.  To prepare for this tutorial, create a new folder for your game in the "games" folder where you installed GX.  Name it something creative like "tutorial1".  Then fire up QB64 and save your blank program in the tutorial1 directory.  (This will ensure that all of the relative paths used below will work as expected.)
 
 ### GX Setup
 First, we need to [include](https://www.qb64.org/wiki/$INCLUDE) the GX engine code:
