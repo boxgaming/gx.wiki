@@ -43,3 +43,12 @@ This control displays the id and animation information, if present, for the curr
 Select the New option from the File Menu.  This will load the new map dialog.
 
 ![](https://github.com/boxgaming/gx/raw/main/project/wiki/mm-01.png)
+
+Specify the size of the map to create the total number of columns and rows of tiles.  Select a tileset image and indicate the size in pixels of each tile.  The tileset image should have all of the tile images on a single sheet with no spacing between images.  For example, the overworld.png tilesheet image in the samples/overworld/img directory contains a sheet of 16x16 tiles:
+![](https://gituhub.com/boxgaming/gx/raw/main/samples/overworld/img/overworld.png)
+
+## Editing the Map
+
+## Working with Layers
+
+## Animating Tiles
