@@ -11,6 +11,7 @@ _Example1_: When embedded within a QB64 [Inform](https://www.qb64.org/inform/) G
 ...
 
 SUB __UI_BeforeUpdateDisplay
+    GXSceneUpdate
     GXSceneDraw
 END SUB
 
