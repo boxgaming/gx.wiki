@@ -13,3 +13,5 @@ An entity is any object that can be placed in the world.  An entity could be a s
 The scene is the viewport into the world at large.   While the world is infinite*, the view into this world is a fixed size and defines the part of the world we see on the screen.  So, for example, if we create a new scene that is 320 pixels x 200 pixels in size we would initially see any content in the world that is between position (0,0) and (320, 200):
 
 _* By "infitite" we mean 4.29B x 4.29B pixels._
+
+## Maps
