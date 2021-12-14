@@ -27,6 +27,7 @@ END SUB
 
 ## See Also
 [[GXSceneCreate]]
+[[GXSceneEmbedded]]
 [[GXSceneDraw]]
 [[GXSceneStart]]
 [[GXSceneStop]]
