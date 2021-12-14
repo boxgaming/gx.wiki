@@ -49,6 +49,14 @@ Specify the size of the map to create by setting the total number of columns and
 ![](https://github.com/boxgaming/gx/raw/main/samples/overworld/img/overworld.png)
 
 ## Editing the Map
+In order to make changes to the map, select a tile from the tileset.  The currently selected tile will be framed with a yellow outline and information about the selected tile will display in the Tile Properties:
+
+Clicking on the map will place the selected tile at the cursor location.
+
+Multiple tiles can be selected as a block.  Click and drag the mouse to select a block of tiles:
+
+The map cursor will now be resized to the size of the tile selection.  Click the map to place the selected tiles at the cursor location:
+
 
 ## Working with Layers
 
