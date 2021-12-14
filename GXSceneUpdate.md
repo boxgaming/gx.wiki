@@ -1,5 +1,5 @@
 ## Syntax
-**GXSceneDraw**
+**GXSceneUpdate**
 
 ## Description
 Update the scene.
