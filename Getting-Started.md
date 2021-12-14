@@ -1,5 +1,5 @@
 ## Prerequisites
-First, you need to install QB64.  Go ahead an do that now if you haven't already.  I'll wait here.
+First, you need to install [QB64](https://github.com/QB64Team/qb64/releases).  Go ahead an do that now if you haven't already.  I'll wait here.
 
 ## Installing GX
 Download the latest release [here](https://github.com/boxgaming/gx/releases).  Unzip the contents into your project directory.
