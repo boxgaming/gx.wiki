@@ -6,7 +6,7 @@ _rows%_ = **GXMapRows**
 ## Examples
 _Example1_: Return the number of rows in the loaded map.
 ```vb
-GXMapLoad "../map/warzone.gxm"
+GXMapLoad "map/warzone.gxm"
 rows% = GXMapRows
 ```
 
