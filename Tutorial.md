@@ -44,7 +44,7 @@ The first parameter specifies the spritesheet to use for the entity image.  In t
 The next two parameters define the size of the entity.  Our character is 16 pixels wide and 20 pixels tall.  As we can see from the spritesheet each animation sequence for the character has four frames of animation.  This is passed in as the final parameter to our [[GXEntityCreate]] function.
 
 ### First Run
-We're almost ready to run our game.  Let's add a call to [[GXSceneStart]] to start the game loop.  (If you haven't saved your .bas file now would be a good time to do so.)  Then press F5 to compile and run the game.  This will launch a new window with our game running:  
+We're almost ready to run our game.  Let's add a call to [[GXSceneStart]] to start the game loop.  Then press F5 to compile and run the game.  This will launch a new window with our game running:  
 ![](https://github.com/boxgaming/gx/raw/main/project/wiki/tutorial-01.png)  
 Ok, so not much to see here yet, but we have our 320x180 scene with our little player guy.  Since we haven't given him any positioning yet he has defaulted to (0,0) which is the same as our default scene location, so he is appearing in the upper left corner.  We haven't added any event handling yet, so we'll just have to end the game by clicking the close window button.
 
@@ -130,7 +130,7 @@ End Sub
 In this method we detect whether one of the arrow keys is currently being pressed.  If so, we set the player character's horizontal and vertical movement (velocity) accordingly using the [[GXEntityVX]] and [[GXEntityVY]] methods.  In this example we are using 25 pixels per second.  If no directional keys are being pressed we set both horizontal and vertical movement to zero to stop the player movement.
 
 ### Animation
-Great, so now we are moving our character around in the scene.  So fun, right?  Wheeeee! Wait, what's that?  The player seems to just be sliding around the screen without changing direction or moving his feet at all?  Well let's add it some entity animations then!
+Great, so now we are moving our character around in the scene.  So fun, right?  Wheeeee! Wait, what's that?  The player seems to just be sliding around the screen without changing direction or moving his feet at all?  Well let's add some entity animations then!
 
 Ok, let's look back at our character spritesheet for a minute:  
 <img src="https://github.com/boxgaming/gx/raw/main/samples/overworld/img/character.png" width="128" height="160"/>  
@@ -211,7 +211,7 @@ GXSceneFollowEntity player, GXSCENE_FOLLOW_ENTITY_CENTER
 GXSceneStart
 ...
 ```
-Awesome, now we can explore the world... but now we have a new challenge.  Our player character can walk right off the map.
+Awesome, we can explore the world... but now we have a new challenge.  Our player character can walk right off the map.
 ![](https://github.com/boxgaming/gx/raw/main/project/wiki/tutorial-05.png)  
 We really only want to follow the player unless he gets to the edge of the map.  We can do this by adding a scene constraint with the [[GXSceneConstrain]] method.
 ```vb
