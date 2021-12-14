@@ -53,3 +53,5 @@ Specify the size of the map to create by setting the total number of columns and
 ## Working with Layers
 
 ## Animating Tiles
+
+## Isometric Maps
