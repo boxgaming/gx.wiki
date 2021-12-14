@@ -6,3 +6,6 @@
 
 3. Are you going to add support for 3D games?
 > Nope.
+
+4. Why doesn't sound work on MacOS?
+> Apple deprecated the sound library that QB64 utilized.  Once this [issue](https://github.com/QB64Team/qb64/issues/87) is resolved we'll reenable sound for MacOS.
