@@ -91,7 +91,7 @@ When a specific layer is selected from this dropdown, only the tiles in that lay
 ![](https://raw.githubusercontent.com/boxgaming/gx/main/project/wiki/mm-09.png)
 
 ### Editing Layers
-The dropdown to the right of the "Edit" label restricts editing to the selected layer.  When a specific layer is selected in the Edit dropdown changes made to the map will only affect the selected layer.  If "All" is selected for the edit layer then tiles will be placed at the next empty layer in the map for the specified position.
+The dropdown to the right of the "Edit" label restricts editing to the selected layer.  When a specific layer is selected in the Edit dropdown, changes made to the map will only affect the selected layer.  If "All" is selected for the edit layer then tiles will be placed at the next empty layer in the map for the specified position.
 
 
 ## Animating Tiles
