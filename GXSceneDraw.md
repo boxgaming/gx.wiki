@@ -26,4 +26,8 @@ END SUB
 ```
 
 ## See Also
-[[GXSceneCreate]], [[GXSceneResize]], [[GXSceneStart]], [[GXSceneStop]]
+[[GXSceneCreate]]
+[[GXSceneEmbedded]]
+[[GXSceneUpdate]]
+[[GXSceneStart]]
+[[GXSceneStop]]
