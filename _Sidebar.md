@@ -9,4 +9,5 @@
 [[Tutorial]]  
 [[Map Maker]]  
 [[Roadmap]]  
+[[Publish to Web]]
 [[FAQ]]
