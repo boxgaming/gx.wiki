@@ -2,17 +2,17 @@ The following table lists the QB64 keywords that are currently supported by the 
 
 |Keyword|Support|Notes|
 |-------|--------|--------|
-|_Delay|Full||
-|_FontWidth|Partial|Only monotype default font 16 supported at present|
-|_Height|Full||
-|_Limit|Limited|At present this is really just an arbitrary sleep|
-|_KeyHit|Limited|Always returns 0 - really only here for existing games that are using any keypress as an exit condition for the game loop|
-|_NewImage|Limited|Only used presently for establishing custom screen sizes|
-|_Pi|Full||
-|_PrintString|||
-|_PrintWidth|Partial|Only monotype font 16 supported at present|
-|_RGB|Partial|The optional imageHandle parameter is ignored|
-|_RGB32|Full||
+|[_Delay]((https://wiki.qb64.org/wiki/DELAY)|Full||
+|[_FontWidth](https://wiki.qb64.org/wiki/FONTWIDTH)|Partial|Only monotype default font 16 supported at present|
+|[_Height](https://wiki.qb64.org/wiki/HEIGHT)|Full||
+|[_Limit](https://wiki.qb64.org/wiki/LIMIT)|Limited|At present this is really just an arbitrary sleep|
+|[_KeyHit](https://wiki.qb64.org/wiki/KEYHIT)|None|Always returns 0 - really only here for existing games that are using any keypress as an exit condition for the game loop|
+|[_NewImage](https://wiki.qb64.org/wiki/NEWIMAGE)|Limited|Only used presently for establishing custom screen sizes|
+|[_Pi](https://wiki.qb64.org/wiki/PI)|Full||
+|[_PrintString](https://wiki.qb64.org/wiki/PRINTSTRING)|||
+|[_PrintWidth](https://wiki.qb64.org/wiki/PRINTWIDTH)|Partial|Only monotype font 16 supported at present|
+|[_RGB](https://wiki.qb64.org/wiki/RGB)|Partial|The optional imageHandle parameter is ignored|
+|[_RGB32](https://wiki.qb64.org/wiki/RGB32)|Full||
 |_Round|Full||
 |_Title|Full||
 |_Trim|Full||
