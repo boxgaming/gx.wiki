@@ -11,8 +11,8 @@ The following table lists the QB64 keywords that are currently supported by the 
 |_Pi|Full||
 |_PrintString|||
 |_PrintWidth|Partial|Only monotype font 16 supported at present|
-|_RGB|||
-|_RGB32|||
+|_RGB|Partial|The optional imageHandle parameter is ignored|
+|_RGB32|Full||
 |_Round|Full||
 |_Title|Full||
 |_Trim|Full||
@@ -41,13 +41,13 @@ The following table lists the QB64 keywords that are currently supported by the 
 |Right$|Full||
 |RTrim$|Full||
 |Rnd|Partial|Parameters passed to this method are ignored.  A new random number is generated for each call.|
-|Screen|Partial||
-|Sgn|||
-|Sin|||
-|Sleep|||
-|Sqr|||
-|Str$|||
-|Tan|||
-|UBound|||
-|UCase$|||
-|Val|||
+|Screen|Partial|Optional active_page and visual_page parameters are not supported.|
+|Sgn|Full||
+|Sin|Full||
+|Sleep|Full||
+|Sqr|Full||
+|Str$|Full||
+|Tan|Full||
+|UBound|Partial|Not currently supporting the optional dimension parameter.|
+|UCase$|Full||
+|[Val](https://wiki.qb64.org/wiki/VAL)|Full||
