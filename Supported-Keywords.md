@@ -2,7 +2,7 @@ The following table lists the QB64 keywords that are currently supported by the 
 
 |Keyword|Support|Notes|
 |-------|--------|--------|
-|[_Delay]((https://wiki.qb64.org/wiki/DELAY)|Full||
+|[_Delay](https://wiki.qb64.org/wiki/DELAY)|Full||
 |[_FontWidth](https://wiki.qb64.org/wiki/FONTWIDTH)|Partial|Only monotype default font 16 supported at present|
 |[_Height](https://wiki.qb64.org/wiki/HEIGHT)|Full||
 |[_Limit](https://wiki.qb64.org/wiki/LIMIT)|Limited|At present this is really just an arbitrary sleep|
