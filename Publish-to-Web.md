@@ -52,7 +52,7 @@ You can test out the results by running the included lightweight webserver (tool
 ![](https://github.com/boxgaming/gx/raw/main/project/wiki/gx2web-01.png)
 
 ### Development Mode ###
-Development mode will allow you to make changes to the game source code and update the web view right in the browser.  This mode is only available when using the included webserver.
+Development mode will allow you to make changes to the game source code and update the web view right in the browser.  This mode is only available when using the included webserver. Use the same URL as the test view, only replacing the "index.html" with "dev.html" (e.g. http://localhost:8080/dist/overworld/dev.html).
 
 ![](https://github.com/boxgaming/gx/raw/main/project/wiki/gx2web-02.png)
 
