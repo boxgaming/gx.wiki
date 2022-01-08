@@ -17,7 +17,7 @@ The following table lists the QB64 keywords that are currently supported by the 
 |[_Title](https://wiki.qb64.org/wiki/TITLE)|Full||
 |[_Trim](https://wiki.qb64.org/wiki/TRIM)|Full||
 |[_Width](https://wiki.qb64.org/wiki/WIDTH)|Full||
-||||
+|&nbsp;| | |
 |[Abs](https://wiki.qb64.org/wiki/ABS)|Full||
 |[Asc](https://wiki.qb64.org/wiki/ASC)|Full||
 |[Atn](https://wiki.qb64.org/wiki/ATN)|Full||
