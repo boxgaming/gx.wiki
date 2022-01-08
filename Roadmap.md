@@ -37,6 +37,3 @@ Here's a summary of the things we're planning to add to the system.  At this poi
   * Fade specific entity
   * Fade background
     * All or a specific one
-
-## Publish to Web
-* Add ability to publish game and assets to javascript-based web version.
