@@ -13,15 +13,15 @@ The following table lists the QB64 keywords that are currently supported by the 
 |[_PrintWidth](https://wiki.qb64.org/wiki/PRINTWIDTH)|Partial|Only monotype font 16 supported at present|
 |[_RGB](https://wiki.qb64.org/wiki/RGB)|Partial|The optional imageHandle parameter is ignored|
 |[_RGB32](https://wiki.qb64.org/wiki/RGB32)|Full||
-|_Round|Full||
-|_Title|Full||
-|_Trim|Full||
-|_Width|Full||
+|[_Round](https://wiki.qb64.org/wiki/ROUND)|Full||
+|[_Title](https://wiki.qb64.org/wiki/TITLE)|Full||
+|[_Trim](https://wiki.qb64.org/wiki/TRIM)|Full||
+|[_Width](https://wiki.qb64.org/wiki/WIDTH)|Full||
 ||||
-|Abs|Full||
-|Asc|Full||
-|Atn|Full||
-|Chr$|Full||
+|[Abs](https://wiki.qb64.org/wiki/ABS)|Full||
+|[Asc](https://wiki.qb64.org/wiki/ASC)|Full||
+|[Atn](https://wiki.qb64.org/wiki/ATN)|Full||
+|[Chr$](https://wiki.qb64.org/wiki/CHR$)|Full||
 |Cls|Full||
 |Color|Partial|Only supports colors defined with RGB/RGB32 at present|
 |Cos|Full||
