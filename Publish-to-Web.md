@@ -3,7 +3,43 @@ GX has the ability to convert your GX-based QB64 game into a web version that ca
 To try it out:
 * Open a command line window and cd to the gx/tools directory.
 * Build the tools with the build.bat or build.sh depending on what OS you are on.
+  * This step will only need to be run once after you have downloaded GX
 * Run the gx2web converter (ex: ./gx2web ../samples/overworld/overworld.bas).  The resulting web assets will be placed into an output folder in the dist directory.
+
+```
+C:\Basic\projects\gx\tools>gx2web ..\samples\overworld\overworld.bas
+Converting game [overworld] from source [overworld.bas] in directory [..\samples\overworld]...
+Preparing output directory [C:\Basic\projects\gx\tools\dist\overworld]
+Converting QB64 to Javascript...
+        1 file(s) copied.
+Copying images...
+..\samples\overworld\img\character.png
+..\samples\overworld\img\coin.png
+..\samples\overworld\img\fire.png
+..\samples\overworld\img\flag.png
+..\samples\overworld\img\objects.png
+..\samples\overworld\img\overworld.png
+        6 file(s) copied.
+Copying sounds...
+Converting maps...
+ -> overworld.gxm
+ -> overworld.map
+Copying web framework...
+C:\Basic\projects\gx\tools\web\dev.html
+C:\Basic\projects\gx\tools\web\fullscreen.png
+C:\Basic\projects\gx\tools\web\gx-logo.png
+C:\Basic\projects\gx\tools\web\gx.js
+C:\Basic\projects\gx\tools\web\index.html
+C:\Basic\projects\gx\tools\web\play.png
+C:\Basic\projects\gx\tools\web\qb64.js
+C:\Basic\projects\gx\tools\web\test.html
+C:\Basic\projects\gx\tools\web\qb64\font.png
+9 File(s) copied
+C:\Basic\projects\gx\tools\dist\overworld\gx
+tmp\__gx_font_default.png
+tmp\__gx_font_default_black.png
+        2 file(s) copied.
+```
 
 You can test out the results by running the included lightweight webserver and opening a new browser window to the output location (ex: http://localhost:8080/dist/overworld/index.html).
 
