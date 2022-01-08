@@ -51,5 +51,5 @@ tmp\__gx_font_default_black.png
 You can test out the results by running the included lightweight webserver (tools/webserver.exe) and opening a new browser window to the output location (ex: http://localhost:8080/dist/overworld/index.html).
 
 ## QB64 Language Support ##
-The GX-to-Web converter supports a large portion of the QB64/QBasic syntax.  In addition to the GX API, the converter also supports the following standard [QB64 keywords](Supported-Keywords).
+The GX-to-Web converter supports a large subset of the QB64/QBasic syntax.  In addition to the GX API, the converter also supports the following standard [QB64 keywords](Supported-Keywords).
 
