@@ -30,24 +30,24 @@ The following table lists the QB64 keywords that are currently supported by the 
 |[InStr](https://wiki.qb64.org/wiki/INSTR)|Full||
 |[Int](https://wiki.qb64.org/wiki/INT)|Full||
 |[Left$](https://wiki.qb64.org/wiki/LEFT$)|Full||
-|[LCase$](https://wiki.qb64.org/wiki/LCASE$]|Full||
+|[LCase$](https://wiki.qb64.org/wiki/LCASE$)|Full||
 |[Len](https://wiki.qb64.org/wiki/LEN)|Full||
 |[Line](https://wiki.qb64.org/wiki/LINE)|Partial|No support for dashed/dotted line patterns|
-|[Line Input](https://wiki.qb64.org/wiki/LINE-INPUT)|Partial|No support for optional prompt|
-|Locate|Partial|Only monotype font 16 supported at present|
-|LTrim$|Full||
-|Mid$|Full||
-|Print|Partial|Only simple screen print statements. No support for line break prevention (;) or comma-separated lists of print values, no file handle support|
-|Right$|Full||
-|RTrim$|Full||
-|Rnd|Partial|Parameters passed to this method are ignored.  A new random number is generated for each call.|
-|Screen|Partial|Optional active_page and visual_page parameters are not supported.|
-|Sgn|Full||
-|Sin|Full||
-|Sleep|Full||
-|Sqr|Full||
-|Str$|Full||
-|Tan|Full||
-|UBound|Partial|Not currently supporting the optional dimension parameter.|
-|UCase$|Full||
+|[Line Input](https://wiki.qb64.org/wiki/LINE_INPUT)|Partial|No support for optional prompt|
+|[Locate](https://wiki.qb64.org/wiki/LOCATE)|Partial|Only monotype font 16 supported at present|
+|[LTrim$](https://wiki.qb64.org/wiki/LTRIM$)|Full||
+|[Mid$](https://wiki.qb64.org/wiki/MID)|Full||
+|[Print](https://wiki.qb64.org/wiki/PRINT)|Partial|Only simple screen print statements. No support for line break prevention (;) or comma-separated lists of print values. No file handle support|
+|[Right$](https://wiki.qb64.org/wiki/RIGHT$)|Full||
+|[RTrim$](https://wiki.qb64.org/wiki/RTRIM$]|Full||
+|[Rnd](https://wiki.qb64.org/wiki/RND)|Partial|Parameters passed to this method are ignored.  A new random number is generated for each call.|
+|[Screen](https://wiki.qb64.org/wiki/SCREEN)|Partial|Optional active_page and visual_page parameters are not supported.|
+|[Sgn](https://wiki.qb64.org/wiki/SGN)|Full||
+|[Sin](https://wiki.qb64.org/wiki/SIN)|Full||
+|[Sleep](https://wiki.qb64.org/wiki/SLEEP)|Full||
+|[Sqr](https://wiki.qb64.org/wiki/SQR)|Full||
+|[Str$](https://wiki.qb64.org/wiki/STR$)|Full||
+|[Tan](https://wiki.qb64.org/wiki/TAN)|Full||
+|[UBound](https://wiki.qb64.org/wiki/UBOUND)|Partial|Not currently supporting the optional dimension parameter.|
+|[UCase$](https://wiki.qb64.org/wiki/UCASE$)|Full||
 |[Val](https://wiki.qb64.org/wiki/VAL)|Full||
