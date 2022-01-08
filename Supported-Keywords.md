@@ -39,7 +39,7 @@ The following table lists the QB64 keywords that are currently supported by the 
 |[Mid$](https://wiki.qb64.org/wiki/MID)|Full||
 |[Print](https://wiki.qb64.org/wiki/PRINT)|Partial|Only simple screen print statements. No support for line break prevention (;) or comma-separated lists of print values. No file handle support|
 |[Right$](https://wiki.qb64.org/wiki/RIGHT$)|Full||
-|[RTrim$](https://wiki.qb64.org/wiki/RTRIM$]|Full||
+|[RTrim$](https://wiki.qb64.org/wiki/RTRIM$)|Full||
 |[Rnd](https://wiki.qb64.org/wiki/RND)|Partial|Parameters passed to this method are ignored.  A new random number is generated for each call.|
 |[Screen](https://wiki.qb64.org/wiki/SCREEN)|Partial|Optional active_page and visual_page parameters are not supported.|
 |[Sgn](https://wiki.qb64.org/wiki/SGN)|Full||
