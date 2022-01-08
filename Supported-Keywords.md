@@ -22,18 +22,18 @@ The following table lists the QB64 keywords that are currently supported by the 
 |[Asc](https://wiki.qb64.org/wiki/ASC)|Full||
 |[Atn](https://wiki.qb64.org/wiki/ATN)|Full||
 |[Chr$](https://wiki.qb64.org/wiki/CHR$)|Full||
-|Cls|Full||
-|Color|Partial|Only supports colors defined with RGB/RGB32 at present|
-|Cos|Full||
-|Fix|Fix||
-|Input|Partial|No support for prompts or multiple input variables|
-|InStr|Full||
-|Int|Full||
-|Left$|Full||
-|LCase$|Full||
-|Len|Full||
-|Line|Partial|No support for dashed/dotted line patterns|
-|Line Input|Partial|No support for optional prompt|
+|[Cls](https://wiki.qb64.org/wiki/CLS)|Full||
+|[Color](https://wiki.qb64.org/wiki/COLOR)|Partial|Only supports colors defined with RGB/RGB32 at present|
+|[Cos](https://wiki.qb64.org/wiki/COS)|Full||
+|[Fix](https://wiki.qb64.org/wiki/FIX)|Fix||
+|[Input](https://wiki.qb64.org/wiki/INPUT)|Partial|No support for prompts or multiple input variables|
+|[InStr](https://wiki.qb64.org/wiki/INSTR)|Full||
+|[Int](https://wiki.qb64.org/wiki/INT)|Full||
+|[Left$](https://wiki.qb64.org/wiki/LEFT$)|Full||
+|[LCase$](https://wiki.qb64.org/wiki/LCASE$]|Full||
+|[Len](https://wiki.qb64.org/wiki/LEN)|Full||
+|[Line](https://wiki.qb64.org/wiki/LINE)|Partial|No support for dashed/dotted line patterns|
+|[Line Input](https://wiki.qb64.org/wiki/LINE-INPUT)|Partial|No support for optional prompt|
 |Locate|Partial|Only monotype font 16 supported at present|
 |LTrim$|Full||
 |Mid$|Full||
