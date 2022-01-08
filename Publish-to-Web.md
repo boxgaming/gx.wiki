@@ -50,6 +50,10 @@ tmp\__gx_font_default_black.png
 ## Testing the Web Version ##
 You can test out the results by running the included lightweight webserver (tools/webserver.exe) and opening a new browser window to the output location (ex: http://localhost:8080/dist/overworld/index.html).
 
+### Development Mode ###
+Development mode will allow you to make changes to the game source code and update the web view right in the browser.  This mode is only available when using the included webserver.
+
+
 ## QB64 Language Support ##
 The GX-to-Web converter supports a large subset of the QB64/QBasic syntax.  In addition to the GX API, the converter also supports the following standard 
 QB64 keywords: [Supported Keywords](Supported-Keywords).
