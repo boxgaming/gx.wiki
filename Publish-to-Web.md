@@ -11,4 +11,4 @@ The GX-to-Web converter supports a large portion of the QB64/QBasic syntax.  In 
 
 ### Examples ###
 * [Sleighless](https://boxgm.itch.io/sleighless) - Holiday-themed Platformer
-* [GX2Web Sandbox](https://boxgm.itch.io/qb2js) - Demonstrates exporting various QB64 applications to the web.
+* [QB2JS Sandbox](https://boxgm.itch.io/qb2js) - Demonstrates exporting various QB64 applications to the web.
