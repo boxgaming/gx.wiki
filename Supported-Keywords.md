@@ -2,6 +2,7 @@ The following table lists the QB64 keywords that are currently supported by the 
 
 |Keyword|Support|Notes|
 |-------|--------|--------|
+|[_Continue](https://wiki.qb64.org/wiki/CONTINUE)|Full||
 |[_Delay](https://wiki.qb64.org/wiki/DELAY)|Full||
 |[_FontWidth](https://wiki.qb64.org/wiki/FONTWIDTH)|Partial|Only monotype default font 16 supported at present|
 |[_Height](https://wiki.qb64.org/wiki/HEIGHT)|Full||
@@ -25,7 +26,9 @@ The following table lists the QB64 keywords that are currently supported by the 
 |[Cls](https://wiki.qb64.org/wiki/CLS)|Full||
 |[Color](https://wiki.qb64.org/wiki/COLOR)|Partial|Only supports colors defined with RGB/RGB32 at present|
 |[Cos](https://wiki.qb64.org/wiki/COS)|Full||
+|[Do...Loop](https://wiki.qb64.org/wiki/DO...LOOP)|Full||
 |[Fix](https://wiki.qb64.org/wiki/FIX)|Fix||
+|[If...Then](https://wiki.qb64.org/wiki/IF...THEN)|Partial|No support for "IF <condition> GOTO"|
 |[Input](https://wiki.qb64.org/wiki/INPUT)|Partial|No support for prompts or multiple input variables|
 |[InStr](https://wiki.qb64.org/wiki/INSTR)|Full||
 |[Int](https://wiki.qb64.org/wiki/INT)|Full||
@@ -42,6 +45,7 @@ The following table lists the QB64 keywords that are currently supported by the 
 |[RTrim$](https://wiki.qb64.org/wiki/RTRIM$)|Full||
 |[Rnd](https://wiki.qb64.org/wiki/RND)|Partial|Parameters passed to this method are ignored.  A new random number is generated for each call.|
 |[Screen](https://wiki.qb64.org/wiki/SCREEN)|Partial|Optional active_page and visual_page parameters are not supported.|
+|[Select Case](https://wiki.qb64.org/wiki/SELECT_CASE)|Partial|No support currently for "CASE IS" or "SELECT EVERYCASE"|
 |[Sgn](https://wiki.qb64.org/wiki/SGN)|Full||
 |[Sin](https://wiki.qb64.org/wiki/SIN)|Full||
 |[Sleep](https://wiki.qb64.org/wiki/SLEEP)|Full||
