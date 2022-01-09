@@ -28,7 +28,7 @@ The following table lists the QB64 keywords that are currently supported by the 
 |[Cos](https://wiki.qb64.org/wiki/COS)|Full||
 |[Do...Loop](https://wiki.qb64.org/wiki/DO...LOOP)|Full||
 |[Fix](https://wiki.qb64.org/wiki/FIX)|Fix||
-|[If...Then](https://wiki.qb64.org/wiki/IF...THEN)|Partial|No support for "IF <condition> GOTO"|
+|[If...Then](https://wiki.qb64.org/wiki/IF...THEN)|Partial|No support for "IF _(condition)_ GOTO"|
 |[Input](https://wiki.qb64.org/wiki/INPUT)|Partial|No support for prompts or multiple input variables|
 |[InStr](https://wiki.qb64.org/wiki/INSTR)|Full||
 |[Int](https://wiki.qb64.org/wiki/INT)|Full||
