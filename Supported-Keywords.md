@@ -27,7 +27,8 @@ The following table lists the QB64 keywords that are currently supported by the 
 |[Color](https://wiki.qb64.org/wiki/COLOR)|Partial|Only supports colors defined with RGB/RGB32 at present|
 |[Cos](https://wiki.qb64.org/wiki/COS)|Full||
 |[Do...Loop](https://wiki.qb64.org/wiki/DO...LOOP)|Full||
-|[Fix](https://wiki.qb64.org/wiki/FIX)|Fix||
+|[Fix](https://wiki.qb64.org/wiki/FIX)|Full||
+||[For...Next](https://wiki.qb64.org/wiki/FOR...NEXT)|Full||
 |[If...Then](https://wiki.qb64.org/wiki/IF...THEN)|Partial|No support for "IF _(condition)_ GOTO"|
 |[Input](https://wiki.qb64.org/wiki/INPUT)|Partial|No support for prompts or multiple input variables|
 |[InStr](https://wiki.qb64.org/wiki/INSTR)|Full||
