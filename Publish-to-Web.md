@@ -62,6 +62,8 @@ QB64 keywords: [Supported Keywords](Supported-Keywords).
 
 Current limitations include:
 * Variables must be declared with a DIM/REDIM statement
+  * Multiple comma separated variables on a single DIM line is not currently supported
+  * DIM AS _varname_ syntax is not supported
 * Fixed length strings are not supported (String*n)
 * _BIT type with specific length (_BIT*n)
 * _MEM data type is not supported
