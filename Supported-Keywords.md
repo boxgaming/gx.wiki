@@ -23,7 +23,7 @@ The following table lists the QB64 keywords that are currently supported by the 
 |[Asc](https://wiki.qb64.org/wiki/ASC)|Full||
 |[Atn](https://wiki.qb64.org/wiki/ATN)|Full||
 |[Chr$](https://wiki.qb64.org/wiki/CHR$)|Full||
-|[Cls](https://wiki.qb64.org/wiki/CLS)|Full||
+|[Cls](https://wiki.qb64.org/wiki/CLS)|Partial|No support for optional method and bgColor parameters|
 |[Color](https://wiki.qb64.org/wiki/COLOR)|Partial|Only supports colors defined with RGB/RGB32 at present|
 |[Cos](https://wiki.qb64.org/wiki/COS)|Full||
 |[Do...Loop](https://wiki.qb64.org/wiki/DO...LOOP)|Full||
