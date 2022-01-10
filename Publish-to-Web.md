@@ -64,7 +64,8 @@ Current limitations include:
 * Variables must be declared with a DIM/REDIM statement
   * Multiple comma separated variables on a single DIM line is not currently supported
   * DIM AS _TYPE_ _varname_ syntax is not supported
-  * Limited support for resizing arrays with REDIM. _PRESERVE keyword is not currently supported.
+  * Limited support for resizing arrays with REDIM. 
+    * _PRESERVE keyword is not currently supported.
   * STATIC variables are not currently supported.
 * All mathematical operators are supported with the exception of the integer division operator ( \\ )
 * All conditional operations are supported with the exception of XOR
