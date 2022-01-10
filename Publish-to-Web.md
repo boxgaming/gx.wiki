@@ -64,8 +64,12 @@ Current limitations include:
 * Variables must be declared with a DIM/REDIM statement
   * Multiple comma separated variables on a single DIM line is not currently supported
   * DIM AS _varname_ syntax is not supported
+  * Limited support for resizing arrays with REDIM. _PRESERVE keyword is not currently supported.
+  * STATIC variables are not currently supported.
+* All mathematical operators are supported with the exception of the integer division operator ( \\ )
+* All conditional operations are supported with the exception of XOR
 * All data types including custom TYPEs are supported with the exception of the following:
   * Fixed length strings are not supported (String*n)
   * _BIT type with specific length (_BIT*n)
   * _MEM data type is not supported
-* Precompiler directives (e.g. $Include) are currently ignored
+* Precompiler directives (e.g. $Include, $Checking) are currently ignored
