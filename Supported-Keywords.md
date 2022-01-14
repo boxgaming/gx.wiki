@@ -1,4 +1,4 @@
-The following table lists the QB64 keywords that are currently supported by the GX web publisher. This page will be updated as additional keyword support is added to the QB2JS converter.
+The following table lists the QB64 keywords that are currently supported by the GX web publisher. If not listed here then the assumption can be made that the keyword is not supported.  This page will be updated as additional keyword support is added to the QB2JS converter.
 
 |Keyword|Support|Notes|
 |-------|--------|--------|
@@ -7,6 +7,7 @@ The following table lists the QB64 keywords that are currently supported by the 
 |[_FontWidth](https://wiki.qb64.org/wiki/FONTWIDTH)|Partial|Only monotype default font 16 supported at present|
 |[_Height](https://wiki.qb64.org/wiki/HEIGHT)|Full||
 |[_Limit](https://wiki.qb64.org/wiki/LIMIT)|Limited|At present this is really just an arbitrary sleep|
+|[_KeyDown](https://wiki.qb64.org/wiki/KEYDOWN)|None|See [[GXKeyDown]]|
 |[_KeyHit](https://wiki.qb64.org/wiki/KEYHIT)|None|Always returns 0 - really only here for existing games that are using any keypress as an exit condition for the game loop|
 |[_NewImage](https://wiki.qb64.org/wiki/NEWIMAGE)|Limited|Only used presently for establishing custom screen sizes|
 |[_Pi](https://wiki.qb64.org/wiki/PI)|Full||
