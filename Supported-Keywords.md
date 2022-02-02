@@ -42,6 +42,8 @@ The following table lists the QB64 keywords that are currently supported by the 
 |[Color](https://wiki.qb64.org/wiki/COLOR)|Partial|Only supports colors defined with RGB/RGB32 at present|
 |[Command$](https://wiki.qb64.org/wiki/COMMAND$)|Limited|Always returns an empty string|
 |[Cos](https://wiki.qb64.org/wiki/COS)|Full||
+|[Dim](https://wiki.qb64.org/wiki/DIM)|Partial|"Dim As [Type]" syntax is the best supported option currently|
+|[ReDim](https://wiki.qb64.org/wiki/REDIM)|Partial|"ReDim As [Type]" syntax is the best supported option currently|
 |[Do...Loop](https://wiki.qb64.org/wiki/DO...LOOP)|Full||
 |[Exit](https://wiki.qb64.org/wiki/EXIT)|Full||
 |[Exp](https://wiki.qb64.org/wiki/EXP)|Full||
@@ -77,3 +79,4 @@ The following table lists the QB64 keywords that are currently supported by the 
 |[UBound](https://wiki.qb64.org/wiki/UBOUND)|Partial|Not currently supporting the optional dimension parameter.|
 |[UCase$](https://wiki.qb64.org/wiki/UCASE$)|Full||
 |[Val](https://wiki.qb64.org/wiki/VAL)|Full||
+|[While...WEnd](https://wiki.qb64.org/wiki/WHILE...WEND)|Full||
