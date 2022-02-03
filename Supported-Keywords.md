@@ -1,5 +1,6 @@
 The following table lists the QB64 keywords that are currently supported by the GX web publisher. If not listed here then the assumption can be made that the keyword is not supported.  This page will be updated as additional keyword support is added to the QB2JS converter.
 
+## QB64 Extended Keywords
 |Keyword|Support|Notes|
 |-------|--------|--------|
 |[_Alpha32](https://wiki.qb64.org/wiki/ALPHA32)|Full||
@@ -32,7 +33,6 @@ The following table lists the QB64 keywords that are currently supported by the 
 |[_Title](https://wiki.qb64.org/wiki/TITLE)|Full||
 |[_Trim](https://wiki.qb64.org/wiki/TRIM)|Full||
 |[_Width](https://wiki.qb64.org/wiki/WIDTH)|Full||
-|&nbsp;| | |
 |[Abs](https://wiki.qb64.org/wiki/ABS)|Full||
 |[Asc](https://wiki.qb64.org/wiki/ASC)|Full||
 |[Atn](https://wiki.qb64.org/wiki/ATN)|Full||
@@ -44,6 +44,7 @@ The following table lists the QB64 keywords that are currently supported by the 
 |[Cos](https://wiki.qb64.org/wiki/COS)|Full||
 |[Dim](https://wiki.qb64.org/wiki/DIM)|Partial|"Dim As [Type]" syntax is the best supported option currently|
 |[ReDim](https://wiki.qb64.org/wiki/REDIM)|Partial|"ReDim As [Type]" syntax is the best supported option currently|
+|[End](https://wiki.qb64.org/wiki/END)|Full||
 |[Do...Loop](https://wiki.qb64.org/wiki/DO...LOOP)|Full||
 |[Exit](https://wiki.qb64.org/wiki/EXIT)|Full||
 |[Exp](https://wiki.qb64.org/wiki/EXP)|Full||
@@ -74,6 +75,7 @@ The following table lists the QB64 keywords that are currently supported by the 
 |[Sqr](https://wiki.qb64.org/wiki/SQR)|Full||
 |[Str$](https://wiki.qb64.org/wiki/STR$)|Full||
 |[Swap](https://wiki.qb64.org/wiki/SWAP)|Full||
+|[System](https://wiki.qb64.org/wiki/SYSTEM)|Full||
 |[Tan](https://wiki.qb64.org/wiki/TAN)|Full||
 |[Timer](https://wiki.qb64.org/wiki/TIMER)|Partial|Not currently supporting the optional accuracy parameter.|
 |[UBound](https://wiki.qb64.org/wiki/UBOUND)|Partial|Not currently supporting the optional dimension parameter.|
