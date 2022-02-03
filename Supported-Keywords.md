@@ -1,6 +1,5 @@
 The following table lists the QB64 keywords that are currently supported by the GX web publisher. If not listed here then the assumption can be made that the keyword is not supported.  This page will be updated as additional keyword support is added to the QB2JS converter.
 
-## QB64 Extended Keywords
 |Keyword|Support|Notes|
 |-------|--------|--------|
 |[_Alpha32](https://wiki.qb64.org/wiki/ALPHA32)|Full||
