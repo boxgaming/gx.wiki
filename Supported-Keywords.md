@@ -15,8 +15,7 @@ The following table lists the QB64 keywords that are currently supported by the 
 |[InStrRev](https://wiki.qb64.org/wiki/INSTRREV)|Full||
 |[_Limit](https://wiki.qb64.org/wiki/LIMIT)|Limited|At present this is really just an arbitrary sleep|
 |[_KeyDown](https://wiki.qb64.org/wiki/KEYDOWN)|Limited|See [[GXKeyDown]]|
-|[_KeyHit](https://wiki.qb64.org/wiki/KEYHIT)|None|Always returns 0 - really only here for existing games that are using any keypress as an exit condition for the game loop.  
-See [[GXKeyDown]]|
+|[_KeyHit](https://wiki.qb64.org/wiki/KEYHIT)|None|Always returns 0 - really only here for existing games that are using any keypress as an exit condition for the game loop. See [[GXKeyDown]]|
 |[_MouseButton](https://wiki.qb64.org/wiki/MOUSEINPUT)|Full||
 |[_MouseInput](https://wiki.qb64.org/wiki/MOUSEINPUT)|Partial|Not currently detecting scroll wheel events.|
 |[_MouseX](https://wiki.qb64.org/wiki/MOUSEX)|Full||
