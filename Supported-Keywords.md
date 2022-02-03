@@ -44,8 +44,8 @@ The following table lists the QB64 keywords that are currently supported by the 
 |[Cos](https://wiki.qb64.org/wiki/COS)|Full||
 |[Dim](https://wiki.qb64.org/wiki/DIM)|Partial|"Dim As [Type]" syntax is the best supported option currently|
 |[ReDim](https://wiki.qb64.org/wiki/REDIM)|Partial|"ReDim As [Type]" syntax is the best supported option currently|
-|[End](https://wiki.qb64.org/wiki/END)|Partial|Optional exit code parameter is ignored|
 |[Do...Loop](https://wiki.qb64.org/wiki/DO...LOOP)|Full||
+|[End](https://wiki.qb64.org/wiki/END)|Partial|Optional return code parameter is ignored|
 |[Exit](https://wiki.qb64.org/wiki/EXIT)|Full||
 |[Exp](https://wiki.qb64.org/wiki/EXP)|Full||
 |[Fix](https://wiki.qb64.org/wiki/FIX)|Full||
@@ -75,7 +75,7 @@ The following table lists the QB64 keywords that are currently supported by the 
 |[Sqr](https://wiki.qb64.org/wiki/SQR)|Full||
 |[Str$](https://wiki.qb64.org/wiki/STR$)|Full||
 |[Swap](https://wiki.qb64.org/wiki/SWAP)|Full||
-|[System](https://wiki.qb64.org/wiki/SYSTEM)|Partial|Optional exit code parameter is ignored|
+|[System](https://wiki.qb64.org/wiki/SYSTEM)|Partial|Optional return code parameter is ignored|
 |[Tan](https://wiki.qb64.org/wiki/TAN)|Full||
 |[Timer](https://wiki.qb64.org/wiki/TIMER)|Partial|Not currently supporting the optional accuracy parameter.|
 |[UBound](https://wiki.qb64.org/wiki/UBOUND)|Partial|Not currently supporting the optional dimension parameter.|
