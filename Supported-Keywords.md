@@ -22,7 +22,7 @@ The following table lists the QB64 keywords that are currently supported by the 
 |[_MouseY](https://wiki.qb64.org/wiki/MOUSEY)|Full||
 |[_NewImage](https://wiki.qb64.org/wiki/NEWIMAGE)|Limited|Only used presently for establishing custom screen sizes|
 |[_Pi](https://wiki.qb64.org/wiki/PI)|Full||
-|[_PrintString](https://wiki.qb64.org/wiki/PRINTSTRING)|||
+|[_PrintString](https://wiki.qb64.org/wiki/PRINTSTRING)|Partial|Optional imageHandle parameter is not supported|
 |[_PrintWidth](https://wiki.qb64.org/wiki/PRINTWIDTH)|Partial|Only monotype font 16 supported at present|
 |[_RGB](https://wiki.qb64.org/wiki/RGB)|Partial|The optional imageHandle parameter is not supported|
 |[_Red](https://wiki.qb64.org/wiki/RED)|Partial|The optional imageHandle parameter is not supported|
