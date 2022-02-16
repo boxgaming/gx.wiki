@@ -51,11 +51,6 @@ You can test out the results by running the included lightweight webserver (tool
 
 ![](https://github.com/boxgaming/gx/raw/main/project/wiki/gx2web-01.png)
 
-### Development Mode ###
-Development mode will allow you to make changes to the game source code and update the web view right in the browser.  This mode is only available when using the included webserver. Use the same URL as the test view, only replacing the "index.html" with "dev.html" (e.g. http://localhost:8080/dist/overworld/dev.html).
-
-![](https://github.com/boxgaming/gx/raw/main/project/wiki/gx2web-02.png)
-
 ## QB64 Language Support ##
 The GX-to-Web converter supports a large subset of the QB64/QBasic syntax.  In addition to the GX API, the converter also supports the following standard 
 QB64 keywords: [Supported Keywords](Supported-Keywords).
