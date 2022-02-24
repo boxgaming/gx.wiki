@@ -1,1 +1,1 @@
-This page has moved here: [QBJS - Supported Keywords](https://github.com/boxgaming/gx/wiki/Supported-Keywords)
+This page has moved here: [QBJS - Supported Keywords](https://github.com/boxgaming/qbjs/wiki/Supported-Keywords)
