@@ -3,7 +3,6 @@ GX has the ability to convert your GX-based QB64 game into a web version that ca
 ## Examples ##
 * [Sleighless](https://boxgm.itch.io/sleighless) - Holiday-themed Platformer
 * [The Legend of GX](https://boxgm.itch.io/the-legend-of-gx) - Demonstration of a classic NES title
-* [QB2JS Sandbox](https://boxgm.itch.io/qb2js) - Demonstrates exporting various QB64 applications to the web.
 
 ## Running the Converter ##
 * Open a command line window and cd to the gx/tools directory.
