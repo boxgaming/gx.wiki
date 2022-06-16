@@ -20,5 +20,5 @@ The current alpha version has support for:
 * Device input management
   * Keyboard, mouse, and game controller
 * Interactive debugging
-* Export to Web (experimental)
+* Export to Web
  
