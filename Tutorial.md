@@ -83,7 +83,7 @@ End Sub
 ```
 The example here is using a [Select Case](https://github.com/QB64Official/qb64/wiki/SELECT-CASE) statement so we can expand this to handle multiple events that the engine will be sending our game.  The UPDATE event is fired at the beginning of every frame of the game loop.  This allows us to do things like detect player input and move non-player characters in the game. Now when we run the application we can see that if we press the Escape key that we see the standard QBasic end of program message:
 ![](https://github.com/boxgaming/gx/raw/main/project/wiki/tutorial-03.png)  
-If you wish to have the game exit immediately after the scene stops add a call to the [System](https://www.qb64.org/wiki/SYSTEM) method:
+If you wish to have the game exit immediately after the scene stops add a call to the [System](https://github.com/QB64Official/qb64/wiki/SYSTEM) method:
 ```vb
 ...
 GXSceneStart
