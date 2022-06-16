@@ -1,6 +1,6 @@
 # Welcome to the GX Wiki!
 
-GX is a basic game engine... literally. This is a Game(G) Engine(X) built with and for [QB64](https://www.qb64.org), a QBasic/QuickBASIC IDE and compiler with modern extensions.
+GX is a basic game engine... literally. This is a Game(G) Engine(X) built with and for [QB64](https://www.qb64.com), a QBasic/QuickBASIC IDE and compiler with modern extensions.
 
 GX supports basic 2D gaming: platformer, top-down, etc.... you know, classic NES/SNES type games.  The engine also provides support for isometric tiled games as well.
 
