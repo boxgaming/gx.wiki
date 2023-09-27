@@ -1,5 +1,5 @@
 ## Prerequisites
-First, you need to install [QB64](https://github.com/QB64Team/qb64/releases).  Go ahead an do that now if you haven't already.  I'll wait here.
+First, you need to install [QB64](https://github.com/QB64Official/qb64/releases).  Go ahead and do that now if you haven't already.  I'll wait here.
 
 ## Installing GX
 Download the latest release [here](https://github.com/boxgaming/gx/releases).  Unzip the contents into your project directory.
@@ -42,4 +42,4 @@ Compiling C++ code into executable...
 ## Try it out
 Go to the samples directory and open one of the samples in QB64.  Press F5 to run the sample.
 
-When you're ready to learn more, check out the [[Basic Concepts]] page for an overview of the engine or head over to the [[Tutorial]] page to build your first game.
+When you're ready to learn more, check out the [Basic Concepts](Basic-Concepts) page for an overview of the engine or head over to the [Tutorial](Tutorial) page to build your first game.
