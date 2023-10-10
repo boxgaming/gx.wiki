@@ -5,7 +5,7 @@
 - [Background](#Background)
 - [Map](#Map)
 - [Tileset](#Tileset)
-- [Fonts](#Fonts)
+- [Font](#Font)
 - [Device Input](#Device-Input)
 - [Sound](#Sound)
 - [Miscellaneous](#Miscellaneous)
@@ -120,7 +120,7 @@
 |GXTilesetAnimationFrames||
 |GXTilesetAnimationSpeed||
 
-## Fonts
+## Font
 |Method|Description|
 |-------|-----------|
 |GXFontCreate||
