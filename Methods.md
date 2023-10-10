@@ -100,7 +100,7 @@
 |GXMapLoad||
 |GXMapIsometric||
 
-## Tilesets
+## Tileset
 |Method|Description|
 |-------|-----------|
 |GXTilesetCreate||
