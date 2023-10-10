@@ -1,46 +1,46 @@
 ## Scene
 |Method|Description|
 |-------|-----------|
-|GXSceneCreate|Creates a new scene with the specified pixel width and height.|
-|GXSceneWindowSize|Scales the scene to the specified window size.|
-|GXSceneScale|Scales the scene by the specified scale factor.|
-|GXSceneResize|Resize the scene with the specified pixel width and height.|
-|GXSceneDraw|Draw the scene. This method is called automatically when GX is managing the event/game loop. Call this method for each page draw event when the event/game loop is being handled externally.|
-|GXSceneMove|Moves the scene position by the number of pixels specified by the dx and dy values.|
-|GXScenePos|Positions the scene at the specified x and y coordinates. The default position for a scene is (0,0). Negative x and y values are valid.|
-|GXSceneX|Returns the scene's current y position.|
-|GXSceneY|Returns the scene's current y position.|
-|GXSceneWidth|Returns the scene width.|
-|GXSceneHeight|Returns the scene height.|
-|GXSceneColumns|Returns the number of tile columns that can be displayed within the scene. This value will be zero unless a tiled map has been created or loaded.|
-|GXSceneRows|Returns the number of tile rows that can be displayed within the scene. This value will be zero unless a tiled map has been created or loaded.|
-|GXSceneStart|Start the game loop. This method will not return control to the calling program until the game loop is interrupted with the GXSceneStop method.  Game events will be sent to the GXOnGameEvent method during the game loop execution.|
+|[GXSceneCreate](GXSceneCreate)|Creates a new scene with the specified pixel width and height.|
+|[GXSceneWindowSize](GXSceneWindowSize)|Scales the scene to the specified window size.|
+|[GXSceneScale](GXSceneScale)|Scales the scene by the specified scale factor.|
+|[GXSceneResize](GXSceneResize)|Resize the scene with the specified pixel width and height.|
+|[GXSceneDraw](GXSceneDraw)|Draw the scene. This method is called automatically when GX is managing the event/game loop. Call this method for each page draw event when the event/game loop is being handled externally.|
+|[GXSceneMove](GXSceneMove)|Moves the scene position by the number of pixels specified by the dx and dy values.|
+|[GXScenePos](GXScenePos)|Positions the scene at the specified x and y coordinates. The default position for a scene is (0,0). Negative x and y values are valid.|
+|[GXSceneX](GXSceneX)|Returns the scene's current y position.|
+|[GXSceneY](GXSceneY)|Returns the scene's current y position.|
+|[GXSceneWidth](GXSceneWidth)|Returns the scene width.|
+|[GXSceneHeight](GXSceneHeight)|Returns the scene height.|
+|[GXSceneColumns](GXSceneColumns)|Returns the number of tile columns that can be displayed within the scene. This value will be zero unless a tiled map has been created or loaded.|
+|[GXSceneRows](GXSceneRows)|Returns the number of tile rows that can be displayed within the scene. This value will be zero unless a tiled map has been created or loaded.|
+|[GXSceneStart](GXSceneStart)|Start the game loop. This method will not return control to the calling program until the game loop is interrupted with the GXSceneStop method.  Game events will be sent to the GXOnGameEvent method during the game loop execution.|
 |GXSceneUpdate||
 |GXSceneFollowEntity||
 |GXSceneConstrain||
 |GXSceneStop||
-|GXSceneStop|Stop the game loop. This method will cause the game loop to end and return control to the calling program.|
+|[GXSceneStop](GXSceneStop)|Stop the game loop. This method will cause the game loop to end and return control to the calling program.|
 |GXSceneEmbedded||
 
 ## Entity (Sprite) Management
 |Method|Description|
 |-------|-----------|
-|GXEntityAnimate||
-|GXEntityAnimateStop||
-|GXEntityAnimateMode||
+|[GXEntityAnimate](GXEntityAnimate)|Animates a specified entity.|
+|[GXEntityAnimateStop](GXEntityAnimateStop)|Stops animation of the current animation sequence.|
+|[GXEntityAnimateMode](GXEntityAnimateMode)|Gets or sets the animation mode of a specified entity.|
 |GXEntityCreate||
-|GXScreenEntityCreate||
+|[GXScreenEntityCreate](GXScreenEntityCreate)|Creates a new game entity. In GX an entity is an object that can be placed into and interact with the game world. An entity has an x and y position, a height and width, as well as basic physics properties like velocity. An entity is created from a spritesheet image. Each row of the spritesheet should contain a separate animation sequence.|
 |GXEntityVisible||
-|GXEntityMove||
-|GXEntityPos||
-|GXEntityVX||
-|GXEntityVY||
-|GXEntityX||
-|GXEntityY||
-|GXEntityWidth||
-|GXEntityHeight||
-|GXEntityFrameNext||
-|GXEntityFrameSet||
+|[GXEntityMove](GXEntityMove)|Move the specified entity relative to its current position.|
+|[GXEntityPos](GXEntityPos)|Position the entity at the specified x and y pixel coordinates.|
+|[GXEntityVX](GXEntityVX)|Gets or sets the horizontal velocity (vx) of the specified entity. The value of the horizontal velocity (vx) is specified as the number of pixels per second. A positive value indicates movement to the right. A negative value indicates movement to the left.|
+|[GXEntityVY](GXEntityVY)|Gets or sets the vertical velocity (vx) of the specified entity. The value of the vertical velocity (vx) is specified as the number of pixels per second. A positive value indicates downward movement. A negative value indicates upward movement.|
+|[GXEntityX](GXEntityX)|Returns the horizontal (x) position of the specified entity.|
+|[GXEntityY](GXEntityY)|Returns the vertical (y) position of the specified entity.|
+|[GXEntityWidth](GXEntityWidth)|Returns the width of the specified entity.|
+|[GXEntityHeight](GXEntityHeight)|Returns the height of the specified entity.|
+|[GXEntityFrameNext](GXEntityFrameNext)|Advance to the next animation frame in the current animation sequence for a specified entity.|
+|[GXEntityFrameSet](GXEntityFrameSet)|Set the current animation frame for a specified entity.|
 |GXEntityFrame||
 |GXEntitySequence||
 |GXEntitySequences||
@@ -48,8 +48,8 @@
 |GXEntityFrames||
 |GXEntityType||
 |GXEntityMapLayer||
-|GXEntityApplyGravity||
-|GXEntityCollisionOffset||
+|[GXEntityApplyGravity](GXEntityApplyGravity)|Gets or sets the "apply gravity" mode of a specified entity.|
+|[GXEntityCollisionOffset](GXEntityCollisionOffset)|Sets the collision offset for a specified entity. By default the collision rectangle is set to the border of the entity as defined by its height and width. A smaller or larger area can be defined for collision detection with this method.|
 |GXEntityCollisionOffsetLeft||
 |GXEntityCollisionOffsetTop||
 |GXEntityCollisionOffsetRight||
@@ -59,16 +59,16 @@
 ## Background
 |Method|Description|
 |-------|-----------|
-|GXBackgroundAdd||
+|[GXBackgroundAdd](GXBackgroundAdd)|Adds a new background image to the current scene.|
 |GXBackgroundWrapFactor||
-|GXBackgroundClear||
+|[GXBackgroundClear](GXBackgroundClear)|Removes all background images from the scene.|
 
 ## Map
 |Method|Description|
 |-------|-----------|
 |GXMapCreate||
-|GXMapColumns||
-|GXMapRows||
+|[GXMapColumns](GXMapColumns)|Returns the width of the map in tile columns.|
+|[GXMapRows](GXMapRows)|Returns the height of the map in tile rows.|
 |GXMapLayers||
 |GXMapLayerVisible||
 |GXMapLayerVisible||
@@ -121,7 +121,7 @@
 ## Device Input
 |Method|Description|
 |-------|-----------|
-|GXKeyDown||
+|[GXKeyDown](GXKeyDown)|Returns a true or false value indicating whether the key identified by the keyCode% paramter is currently being pressed. [Key codes constants](https://github.com/boxgaming/gx/wiki/Constants#keyboard) are defined with the prefix "GXKEY_".|
 |GXKeyInput||
 |GXDeviceInputDetect||
 |GXDeviceInputTest||
@@ -144,12 +144,13 @@
 ## Miscellaneous
 |Method|Description|
 |-------|-----------|
-|GXGravity||
-|GXFullScreen|Gets/sets the fullscreen status.  When set to true the scene content will stretch to fill the entire screen. This value is set to false by default.|
-|GXFrameRate|Gets/sets the current frame rate (expressed in frames-per-second or FPS). The default value for the frame rate is 60.|
+|[GXFullScreen](GXFullScreen)|Gets or sets the fullscreen status.  When set to true the scene content will stretch to fill the entire screen. This value is set to false by default.|
+|[GXFrame](GXFrame)|Returns the current frame. This is a frame counter that starts when [GXSceneStart](GXSceneStart) is called. It is initially set to zero and is incremented on each frame.|
+|[GXFrameRate](GXFrameRate)|Gets or sets the current frame rate (expressed in frames-per-second or FPS). The default value for the frame rate is 60.|
 |GXSleep||
 |GXMouseX||
 |GXMouseY||
+|GXGravity||
 |GXHardwareAcceleration||
 
 ## Debugging
