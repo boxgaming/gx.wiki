@@ -1,15 +1,15 @@
 ## GX API Reference
 - [Constants](Constants)
-- [Scene](#Scene)
-- [Entity](#Entity)
-- [Background](#Background)
-- [Map](#Map)
-- [Tileset](#Tileset)
-- [Font](#Font)
-- [Device Input](#Device-Input)
-- [Sound](#Sound)
-- [Miscellaneous](#Miscellaneous)
-- [Debugging](#Debugging)
+- [Scene](#scene)
+- [Entity](#entity)
+- [Background](#background)
+- [Map](#map)
+- [Tileset](#tileset)
+- [Font](#font)
+- [Device Input](#device-input)
+- [Sound](#sound)
+- [Miscellaneous](#miscellaneous)
+- [Debugging](#debugging)
 
 ## Scene
 |Method|Description|
