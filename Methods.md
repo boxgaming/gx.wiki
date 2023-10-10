@@ -1,3 +1,16 @@
+## GX API Reference
+- [Constants](Constants)
+- [Scene](#Scene)
+- [Entity](#Entity)
+- [Background](#Background)
+- [Map](#Map)
+- [Tileset](#Tileset)
+- [Fonts](#Fonts)
+- [Device Input](#Device-Input)
+- [Sound](#Sound)
+- [Miscellaneous](#Miscellaneous)
+- [Debugging](#Debugging)
+
 ## Scene
 |Method|Description|
 |-------|-----------|
@@ -22,7 +35,7 @@
 |[GXSceneStop](GXSceneStop)|Stop the game loop. This method will cause the game loop to end and return control to the calling program.|
 |GXSceneEmbedded||
 
-## Entity (Sprite) Management
+## Entity
 |Method|Description|
 |-------|-----------|
 |[GXEntityAnimate](GXEntityAnimate)|Animates a specified entity.|
@@ -107,7 +120,7 @@
 |GXTilesetAnimationFrames||
 |GXTilesetAnimationSpeed||
 
-## Bitmap Fonts
+## Fonts
 |Method|Description|
 |-------|-----------|
 |GXFontCreate||
