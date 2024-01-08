@@ -4,6 +4,7 @@ GX has the ability to convert your GX-based QB64 game into a web version that ca
 * [Sleighless](https://boxgm.itch.io/sleighless) - Holiday-themed Platformer
 * [The Legend of GX](https://boxgm.itch.io/the-legend-of-gx) - Demonstration of a classic NES title
 * [Enemy Space](https://boxgm.itch.io/enemy-space) - 2022 Jam for All Basic Dialects entry
+* [Ruins of Zeugma](https://boxgm.itch.io/roz) - 2023 Jam for All Basic Dialects entry
 
 ## Running the Converter ##
 * Open a command line window and cd to the gx/tools directory.
