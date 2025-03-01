@@ -1,5 +1,7 @@
 ## Prerequisites
-First, you need to install [QB64](https://github.com/QB64Official/qb64/releases).  Go ahead and do that now if you haven't already.  I'll wait here.
+If you're planning to build a GX game in QBJS, there is no additional setup required.  Just go to https://qbjs.org and start coding.  You can skip the rest of this page.
+
+If you are planning to do your development in QB64 you'll first need to download and install the QB64 compiler from either the [QB64 Official](https://github.com/QB64Official/qb64/releases) or [QB64 Phoenix](https://github.com/QB64-Phoenix-Edition/QB64pe/releases) repository.
 
 ## Installing GX
 Download the latest release [here](https://github.com/boxgaming/gx/releases).  Unzip the contents into your project directory.
