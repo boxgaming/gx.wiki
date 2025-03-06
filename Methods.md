@@ -57,7 +57,6 @@
 |GXEntitySequence||
 |GXEntitySequences||
 |GXEntityFrames||
-|GXEntityFrames||
 |GXEntityType||
 |GXEntityMapLayer||
 |[GXEntityApplyGravity](GXEntityApplyGravity)|Gets or sets the "apply gravity" mode of a specified entity.|
