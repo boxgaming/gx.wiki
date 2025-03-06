@@ -31,7 +31,6 @@
 |GXSceneUpdate||
 |GXSceneFollowEntity||
 |GXSceneConstrain||
-|GXSceneStop||
 |[GXSceneStop](GXSceneStop)|Stop the game loop. This method will cause the game loop to end and return control to the calling program.|
 |GXSceneEmbedded||
 
