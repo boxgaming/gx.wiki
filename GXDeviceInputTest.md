@@ -29,4 +29,5 @@ End Sub
 ## See Also
 [Key Codes](Constants#keyboard)  
 [GXKeyDown](GXKeyDown)  
-[GXKeyInput](GXKeyInput)
+[GXKeyInput](GXKeyInput)  
+[GXDeviceInputDetect](GXDeviceInputDetect)
