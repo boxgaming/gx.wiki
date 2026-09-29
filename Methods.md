@@ -1,15 +1,28 @@
 ## GX API Reference
 - [Constants](Constants)
-- [Scene](#scene)
-- [Entity](#entity)
-- [Background](#background)
-- [Map](#map)
-- [Tileset](#tileset)
-- [Font](#font)
-- [Device Input](#device-input)
-- [Sound](#sound)
-- [Miscellaneous](#miscellaneous)
-- [Debugging](#debugging)
+- [Types](#types)
+- [Methods](#methods)
+  - [Scene](#scene)
+  - [Entity](#entity)
+  - [Background](#background)
+  - [Map](#map)
+  - [Tileset](#tileset)
+  - [Font](#font)
+  - [Device Input](#device-input)
+  - [Sound](#sound)
+  - [Miscellaneous](#miscellaneous)
+  - [Debugging](#debugging)
+
+# Types
+The GX API defines the following custom types which are utilized by the engine methods:
+
+|Type|Description|
+|----|-----------|
+|GXDeviceInput|Defines a device input event. Can represent a button press, axis or wheel movement from the keyboard, mouse, or game controller|
+|GXEvent|Contains information about a game event which is passed to the [GXOnGameEvent](GXGameEvent) method.|
+|GXPosition|Defines a coordinate position by a specified x and y value.|
+
+# Methods
 
 ## Scene
 |Method|Description|
