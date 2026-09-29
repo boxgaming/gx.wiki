@@ -158,12 +158,12 @@ Defines a coordinate position by a specified x and y value.
 |-------|-----------|
 |[GXKeyDown](GXKeyDown)|Returns a true or false value indicating whether the key identified by the keyCode% paramter is currently being pressed. [Key codes constants](https://github.com/boxgaming/gx/wiki/Constants#keyboard) are defined with the prefix "GXKEY_".|
 |[GXKeyInput](GXKeyInput)|Convenience method to define a device input for a keyboard key.|
-|GXDeviceInputDetect||
+|[GXDeviceInputDetect](GXDeviceInputDetect)|Waits for an input from the keyboard, mouse or game controller and populates the specified deviceInput.|
 |[GXDeviceInputTest](GXDeviceInputTest)|Returns a true or false value indicating whether the specified device input is currently being activated.  Device input can be defined as a button press, axis or wheel movement from the keyboard, mouse, or game controller|
-|GXDeviceName||
-|GXDeviceTypeName||
-|GXInputTypeName||
-|GXKeyButtonName||
+|GXDeviceName|Returns a human readable name for a given device id|
+|GXDeviceTypeName|Returns a human readable name for a given device type id|
+|GXInputTypeName|Returns a human readable name for a given input type id|
+|GXKeyButtonName|Returns a human readable name for a given keyboard input value|
 
 ## Sound
 |Method|Description|
