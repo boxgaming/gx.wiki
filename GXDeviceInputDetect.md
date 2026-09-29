@@ -99,4 +99,4 @@ End Sub
 [Key Codes](Constants#keyboard)  
 [GXKeyDown](GXKeyDown)  
 [GXKeyInput](GXKeyInput)  
-[GXDeviceInputDetect](GXDeviceInputDetect)
+[GXDeviceInputTest](GXDeviceInputTest)
