@@ -148,7 +148,7 @@ The GX API defines the following custom types which are utilized by the engine m
 |[GXKeyDown](GXKeyDown)|Returns a true or false value indicating whether the key identified by the keyCode% paramter is currently being pressed. [Key codes constants](https://github.com/boxgaming/gx/wiki/Constants#keyboard) are defined with the prefix "GXKEY_".|
 |GXKeyInput||
 |GXDeviceInputDetect||
-|GXDeviceInputTest||
+|[GXDeviceInputTest](GXDeviceInputTest)|Returns a true or false value indicating whether the specified device input is currently being activated.  Device input can be defined as a button press, axis or wheel movement from the keyboard, mouse, or game controller|
 |GXDeviceName||
 |GXDeviceTypeName||
 |GXInputTypeName||
