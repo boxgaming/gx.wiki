@@ -16,11 +16,22 @@
 # Types
 The GX API defines the following custom types which are utilized by the engine methods:
 
-|Type|Description|
-|----|-----------|
-|GXDeviceInput|Defines a device input event. Can represent a button press, axis or wheel movement from the keyboard, mouse, or game controller|
-|GXEvent|Contains information about a game event which is passed to the [GXOnGameEvent](GXGameEvent) method.|
-|GXPosition|Defines a coordinate position by a specified x and y value.|
+## GXDeviceInput
+Defines a generic device input event. It can represent a button press, axis or wheel movement from the keyboard, mouse, or game controller.  
+This type contains the following members:
+|Field|Description|
+|-----|-----------|
+|deviceId|The system assigned id for the input device|
+|deviceType|Indicates the type of input device<br>GXDEVICE_KEYBOARD, GXDEVICE_MOUSE, or GXDEVICE_CONTROLLER|
+|inputType|Indicates the type of input<br>GXDEVICE_BUTTON, GXDEVICE_AXIS, or GXDEVICE_WHEEL|
+|inputId|The system assigned id for the specific input control|
+|inputValue|The input value for which the device input will be tested|
+
+## GXEvent
+Contains information about a game event which is passed to the [GXOnGameEvent](GXGameEvent) method.
+
+##GXPosition
+Defines a coordinate position by a specified x and y value.
 
 # Methods
 
