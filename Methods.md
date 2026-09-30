@@ -77,19 +77,19 @@ Defines a coordinate position by a specified x and y value.
 |[GXEntityHeight](GXEntityHeight)|Returns the height of the specified entity.|
 |[GXEntityFrameNext](GXEntityFrameNext)|Advance to the next animation frame in the current animation sequence for a specified entity.|
 |[GXEntityFrameSet](GXEntityFrameSet)|Set the current animation frame for a specified entity.|
-|GXEntityFrame||
-|GXEntitySequence||
-|GXEntitySequences||
-|GXEntityFrames||
-|GXEntityType||
-|GXEntityMapLayer||
+|GXEntityFrame|Returns the current animation frame of a specified entity.|
+|GXEntitySequence|Returns the current animation sequence of a specified entity.|
+|GXEntitySequences|Returns the number of animation sequences for a given entity.|
+|GXEntityFrames|Returns the number of animation frames for a specific entity in a given sequence.|
+|GXEntityType|Gets or sets a custom type identifier for a given entity.|
+|GXEntityMapLayer|Sets the map layer at which the entity should be rendered.|
 |[GXEntityApplyGravity](GXEntityApplyGravity)|Gets or sets the "apply gravity" mode of a specified entity.|
 |[GXEntityCollisionOffset](GXEntityCollisionOffset)|Sets the collision offset for a specified entity. By default the collision rectangle is set to the border of the entity as defined by its height and width. A smaller or larger area can be defined for collision detection with this method.|
-|GXEntityCollisionOffsetLeft||
-|GXEntityCollisionOffsetTop||
-|GXEntityCollisionOffsetRight||
-|GXEntityCollisionOffsetBottom||
-|GXEntityCollide||
+|GXEntityCollisionOffsetLeft|Returns the left collision offset for a given entity.|
+|GXEntityCollisionOffsetTop|Returns the top collision offset for a given entity.|
+|GXEntityCollisionOffsetRight|Returns the right collision offset for a given entity.|
+|GXEntityCollisionOffsetBottom|Returns the bottom collision offset for a given entity.|
+|GXEntityCollide|Returns true if two specified entities' collision areas are currently overlapping.|
 
 ## Background
 |Method|Description|
