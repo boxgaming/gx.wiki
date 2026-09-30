@@ -183,8 +183,8 @@ Defines a coordinate position by a specified x and y value.
 |[GXFrame](GXFrame)|Returns the current frame. This is a frame counter that starts when [GXSceneStart](GXSceneStart) is called. It is initially set to zero and is incremented on each frame.|
 |[GXFrameRate](GXFrameRate)|Gets or sets the current frame rate (expressed in frames-per-second or FPS). The default value for the frame rate is 60.|
 |GXSleep||
-|GXMouseX||
-|GXMouseY||
+|GXMouseX|Returns the current mouse x position.|
+|GXMouseY|Returns the current mouse y position.|
 |GXGravity||
 |GXHardwareAcceleration||
 
