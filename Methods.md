@@ -66,7 +66,7 @@ Defines a coordinate position by a specified x and y value.
 |[GXEntityAnimateMode](GXEntityAnimateMode)|Gets or sets the animation mode of a specified entity.|
 |[GXEntityCreate](GXEntityCreate)|Creates a new game entity. In GX an entity is an object that can be placed into and interact with the game world. An entity has an x and y position, a height and width, as well as basic physics properties like velocity. An entity is created from a spritesheet image. Each row of the spritesheet should contain a separate animation sequence.|
 |GXScreenEntityCreate|Creates a new screen entity. The parameters and usage are identical to the [GXEntityCreate](GXEntityCreate) method.  However, unlike regular entities, screen entities use absolute screen pixel coordinates and are rendered on top of all map layers and regular entities.  Screen entities do not trigger any collision events.  Screen entities are useful for elements which should not change with the scene position, like HUD elements.|
-|GXEntityVisible||
+|[GXEntityVisible](GXEntityVisible)|Gets or sets the visibility of a given entity.|
 |[GXEntityMove](GXEntityMove)|Move the specified entity relative to its current position.|
 |[GXEntityPos](GXEntityPos)|Position the entity at the specified x and y pixel coordinates.|
 |[GXEntityVX](GXEntityVX)|Gets or sets the horizontal velocity (vx) of the specified entity. The value of the horizontal velocity (vx) is specified as the number of pixels per second. A positive value indicates movement to the right. A negative value indicates movement to the left.|
