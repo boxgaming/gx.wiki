@@ -30,7 +30,7 @@ This type contains the following members:
 ## GXEvent
 Contains information about a game event which is passed to the [GXOnGameEvent](GXGameEvent) method.
 
-##GXPosition
+## GXPosition
 Defines a coordinate position by a specified x and y value.
 
 # Methods
