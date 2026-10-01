@@ -905,18 +905,3 @@ If we run our program again, we'll now see the new font in action:
 And with that we've come to the end of our platformer tutorial.  You can try out the final version here:  
 [Open in QBJS](https://qbjs.org?src=https://raw.githubusercontent.com/boxgaming/gx/refs/heads/main/project/wiki/platformer-tutorial/part10.zip) |
 [Download](https://raw.githubusercontent.com/boxgaming/gx/refs/heads/main/project/wiki/platformer-tutorial/part10.zip)
-
-## Miscellaneous Notes
-I thought I'd mention a couple of additional items that didn't make it into this tutorial but might be useful to you.
-### Fullscreen Mode
-If you'd like to run your game in full screen mode, simply call the following method after creating your scene:
-```qbasic
-GXFullscreen GX_TRUE
-```
-
-### Hardware Images
-While it might not make a huge difference for a game as simple as this one you can enable hardware image support in QB64 by calling:
-```qbasic
-GXHardwareAcceleration GX_TRUE
-```
-If used, his needs to be the first GX method called in your application.
