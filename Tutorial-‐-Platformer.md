@@ -1,3 +1,4 @@
+# Platformer Tutorial
 For this tutorial we will build this little game below, starting from scratch and building it step-by-step, highlighting the various features of the GX engine along the way.
 
 <img width="645" height="363" alt="image" src="https://github.com/user-attachments/assets/36c9ff2b-fdfe-42d1-baad-07953a49da1c" />
