@@ -23,7 +23,7 @@ This sample includes all of the code needed for building the game in QB64, so yo
 If this is your first time making a GX game it is recommended that you take a quick look at the [Basic Concepts](Basic Concepts) page to familiarize yourself with some of the key concepts of the GX engine.
 
 ### A word about coding conventions
-All methods and constants in GX library are prefixed with "GX" to prevent naming collisions.  Methods are further grouped by concept.  For example, all of the methods that can interact with the scene are prefixed with "GXScene" (e.g. [GXSceneCreate](GXSceneCreate), [GXSceneX](GXSceneX), [GXSceneMove](GXSceneMove)).  A listing of the library methods can be found [here](Methods) (still a work in progress).
+All methods and constants in GX library are prefixed with "GX" to prevent naming collisions.  Methods are further grouped by concept.  For example, all of the methods that can interact with the scene are prefixed with "GXScene" (e.g. [GXSceneCreate](GXSceneCreate), [GXSceneX](GXSceneX), [GXSceneMove](GXSceneMove)).  A listing of the library methods can be found [here](API-Reference) (still a work in progress).
 
 
 # Part 2 - Let's Start Coding
@@ -332,3 +332,74 @@ Here is the completed exercise:
 Now we have the beginnings of an interesting environment for our player.  However, there are two issues that become apparent...  He can walk right through walls and seems to be floating in the air.
 
 In part 5 we'll look at addressing this with collision detection.
+
+
+# Part 5 - Collision Detection
+So, if we want to prevent our player character from being able to walk through walls, we need to be able to detect when a collision has occurred.  
+
+GX has built-in support for two different types of collision detection. The first, which we'll look at now, handles the scenario when an entity collides with a given tile position on the map.  The second, which we may cover in the future, handles the scenario when an entity collides with another entity.
+
+To implement tile collision detection, we need to handle a new event (GXEVENT_COLLISION_TILE).  So, let's add a new Case statement for this event to our main event function GXOnGameEvent and create a new method for this logic:
+```qbasic
+...
+Sub GXOnGameEvent (e As GXEvent)
+    Select Case e.event
+        Case GXEVENT_UPDATE: OnUpdate e
+        Case GXEVENT_COLLISION_TILE: OnTileCollision e
+    End Select
+End Sub
+...
+Sub OnTileCollision(e As GXEvent)
+    If GXMapTile(e.collisionTileX, e.collisionTileY, 1) Then
+        e.collisionResult = GX_TRUE
+    End If
+End Sub
+...
+```
+GX is going to pass us the handle of the entity and information about the tile with which the entity is currently intersecting.  It does this by setting values in the [GXEvent](API-Reference#gxevent) object that is passed to our event handler.  So far, we have only been concerned with the event type. For the tile collision event GX will also set the "entity" attribute to the handle of the entity involved in the collision as well as the position of the tile in the "collisionTileX" and "collisionTileY" attributes. The [GXEvent](API-Reference#gxevent) object has an additional attribute which we can use to communicate back to the engine whether a collision was encountered, "collisionResult".
+
+Since there is currently only one entity (the player), we need only check the map to see whether there is a tile present at the location by calling the [GXMapTile](GXMapTile) function. 
+
+If we run the program now, we'll see that the player will not be able to walk past the walls on either side of the screen.
+
+<img width="512" height="289" alt="image" src="https://github.com/user-attachments/assets/d796b75f-f827-4589-bc79-bef07192cbe2" />
+
+Ok, well that fixed one of our problems, but our player still seems to be walking through the air.  Now that we have our collision detection in place, we can turn on the gravity and our player won't fall through the floor. In GX, gravity is applied at the entity level.  We can apply this to our player by adding a call to the GXEntityApplyGravity method:
+```qbasic
+...
+' Create the player
+Dim Shared player As Long
+player = GXEntityCreate("img/character.png", 16, 20, 4)
+GXEntityPos player, 120, 75
+GXEntityApplyGravity player, GX_TRUE
+...
+```
+
+This will now cause our player to fall down to the ground tiles:
+
+<img width="514" height="290" alt="image" src="https://github.com/user-attachments/assets/3bac176b-0d68-4aff-acf2-d89b172648d1" />
+
+You may also notice that the player is able to walk in front of the tree and barrel tiles.  This is because we are only checking for collisions on layer 1.
+
+Now we can fall, but we're missing a key element of any good platformer... the jump.  We can add this by triggering a sudden upward velocity when the user presses the spacebar by adding the following to our OnUpdate method:
+```qbasic
+...
+    Else
+        GXEntityVX player, 0
+        GXEntityAnimateStop player
+    End If
+    
+    If GXEntityVY(player) = 0 And GXKeyDown(GXKEY_SPACEBAR) Then
+        GXEntityVY player, -120
+    End If
+End Sub
+...
+```
+In addition to checking to see if the spacebar is pressed, we also want to make sure that the player's current Y velocity is 0.  We don't want him to be able to be able to start a jump when he is already jumping or falling.
+
+Putting it all together, we can now walk and jump around our little map!  
+[Open in QBJS](https://qbjs.org?src=https://raw.githubusercontent.com/boxgaming/gx/refs/heads/main/project/wiki/platformer-tutorial/part5.zip) |
+[Download](https://raw.githubusercontent.com/boxgaming/gx/refs/heads/main/project/wiki/platformer-tutorial/part5.zip)
+
+
+Next, we'll look at refining the controls and movement.
