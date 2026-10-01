@@ -2,7 +2,7 @@
 [Basic Concepts](Basic-Concepts)  
 [Tutorials](Tutorial)  
 [Map Maker](Map-Maker)  
-[API Reference](Methods)  
+[API Reference](API-Reference)  
 [Publish to Web](Publish-to-Web)  
 [Roadmap](Roadmap)  
 [FAQ](FAQ)
