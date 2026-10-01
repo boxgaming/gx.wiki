@@ -1,6 +1,6 @@
 [Getting Started](Getting-Started)  
 [Basic Concepts](Basic-Concepts)  
-[Tutorial](Tutorial)  
+[Tutorials](Tutorial)  
 [Map Maker](Map-Maker)  
 [API Reference](Methods)  
 [Publish to Web](Publish-to-Web)  
