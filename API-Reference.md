@@ -1,4 +1,4 @@
-## GX API Reference
+## Contents
 - [Constants](Constants)
 - [Types](#types)
 - [Methods](#methods)
