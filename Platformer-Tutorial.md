@@ -635,3 +635,91 @@ Dim Shared player As Long
 Here's the complete set of changes.  This is the first step where we actually have less code than the last:  
 [Open in QBJS](https://qbjs.org?src=https://raw.githubusercontent.com/boxgaming/gx/refs/heads/main/project/wiki/platformer-tutorial/part7.zip) |
 [Download](https://raw.githubusercontent.com/boxgaming/gx/refs/heads/main/project/wiki/platformer-tutorial/part7.zip)
+
+
+# Part 8 - Collision Layer
+In Part 5 we implemented our original collision detection.  It is based on simple logic that looks to see if our character is intersecting with any tile in layer 1.  If so, then we have a collision, and the player should not be allowed to move through that tile space.  This method works fine for simple maps with simple collision rules.  However, as you add complexity to your map you may run into scenarios where you want to separate the collision rules from the art placement and/or you may want to support different types of collision.  One common approach is to create a dedicated collision layer in your map.  Let's look at creating that for our game.  
+
+We can open the map we were working on in part 6 from the File -> Open menu in the [GX Map Maker](https://boxgaming.github.io/gx-mapmaker/).  Let's create a new layer by selecting the "+" button in the right corner of the Layers Panel:
+
+<img width="939" height="624" alt="image" src="https://github.com/user-attachments/assets/18198760-cdc6-4603-9191-9e8b0a998f4c" />
+
+This will create a new layer with the label "Layer 3".  Let's select that layer in the list to make it the active layer. 
+
+In the bottom right corner of the tilesheet there is a tile that looks like a square with a dotted outline.  This was included to use in our collision layer.  You could actually use any tile you wanted, but it is useful to create one that allows you to see the tiles underneath.
+
+With that tile selected, let's add collision tiles around the borders of our map like so:
+
+<img width="939" height="624" alt="image" src="https://github.com/user-attachments/assets/855ed6ad-f3d0-4f90-8efc-a9493117445d" />
+
+Then save the changes with the File -> Save menu item.
+
+Let's incorporate these changes into our game.  Copy the updated platformer.gxm file into map folder of the project.   Let's add a couple of constants:
+```qbasic
+...
+Const COLLISION_LAYER = 3
+Const COLLISION_TILE = 72
+..
+```
+Now let's rework our OnTileCollision method to use the new method:
+```qbasic
+...
+Sub OnTileCollision (e As GXEvent)
+    Dim ctile
+    ctile = GXMapTile(e.collisionTileX, e.collisionTileY, COLLISION_LAYER)
+    If ctile = COLLISION_TILE Then
+        e.collisionResult = GX_TRUE
+    End If
+End Sub
+...
+```
+If we run our game now, we will see that we can now walk right past the little hill in the center of the screen since we did not add any collision tiles in that area.  Unfortunately, we can see the collision tiles on the screen.  No problem, we can remove this from view with a call to the GXMapLayerVisible method:
+```qbasic
+...
+' Create the map
+GXMapLoad "map/platformer.gxm"
+GXMapLayerVisible COLLISION_LAYER, GX_FALSE
+...
+```
+
+Ok, now let's look at a more advanced scenario for collision detection.  Suppose we want our player to be able to walk in front of the little hill in the center but still allow him to jump on top of it.  Well, first we'll need a way to indicate that we should use a different kind of collision detection in our collision layer.
+
+If we go back to our GX Map Maker, we can see that next to the collision tile we just used is another similar tile in position 71.  Let's select that tile and then, with our map layer (3) selected, place that collision tile at the top of our little hill:
+
+<img width="939" height="624" alt="image" src="https://github.com/user-attachments/assets/3e63275c-f63e-472f-bbe2-33a1f82d7a48" />
+
+Save the changes and copy the map into the game project.
+
+Now, let's add a constant for the new collision tile and name it something wildly creative like "COLLISION_TILE2":
+```qbasic
+...
+Const COLLISION_TILE = 72
+Const COLLISION_TILE2 = 71
+...
+```
+
+Then we can update our OnTileCollision method with the new logic for this collision type:
+```qbasic
+...
+Sub OnTileCollision (e As GXEvent)
+    Dim ctile
+    ctile = GXMapTile(e.collisionTileX, e.collisionTileY, COLLISION_LAYER)
+
+    If ctile = COLLISION_TILE Then
+        e.collisionResult = GX_TRUE
+
+    ElseIf ctile = COLLISION_TILE2 Then
+        If GXEntityVY(e.entity) >= 0 Then
+            If GXEntityY(e.entity) + GXEntityHeight(e.entity) < e.collisionTileY * GXTilesetHeight + 1 Then
+                e.collisionResult = GX_TRUE
+            End If
+        End If
+    End If
+End Sub
+...
+```
+Our logic here when intersecting with our new collision tile basically checks to see if the player entity is falling from above the tile, then prevent movement, otherwise, let them pass through.
+
+With these changes we have all of the player movement and collision mechanics in place:  
+[Open in QBJS](https://qbjs.org?src=https://raw.githubusercontent.com/boxgaming/gx/refs/heads/main/project/wiki/platformer-tutorial/part8.zip) |
+[Download](https://raw.githubusercontent.com/boxgaming/gx/refs/heads/main/project/wiki/platformer-tutorial/part8.zip)
