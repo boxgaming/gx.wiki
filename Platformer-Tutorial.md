@@ -789,3 +789,134 @@ Here is the updated project up to this point:
 [Download](https://raw.githubusercontent.com/boxgaming/gx/refs/heads/main/project/wiki/platformer-tutorial/part9.zip)
 
 And with that we're almost done, just one more part to go...
+
+
+# Part 10 - Game Over
+Well, all good things must come to an end, and so it is with our game (and this tutorial).  All that's left from what we set out to cover is to detect when the game has ended and show a "Game Over" message. This message should be shown if the player falls off the screen or when he successfully makes it to the end of the level.
+
+In order to draw text on the screen we need to implement a new event handler for the "Draw Screen" event. So let's add a new Case statement to our GXOnGameEvent and call a new OnDrawScreen method.  For testing purposes let's just have it use the [GXDrawText](GXDrawText) method to display a test message on the screen:
+```qbasic
+...
+Sub GXOnGameEvent (e As GXEvent)
+    Select Case e.event
+        Case GXEVENT_UPDATE: OnUpdate e
+        Case GXEVENT_COLLISION_TILE: OnTileCollision e
+        Case GXEVENT_DRAWSCREEN: OnDrawScreen e
+    End Select
+End Sub
+...
+Sub OnDrawScreen (e As GXEvent)
+    GXDrawText GXFONT_DEFAULT, 1, 1, "TEST"
+End Sub
+...
+```
+The first parameter to the [GXDrawText](GXDrawText) method indicates the bitmap font to use.  There are two default fonts included with the engine GXFONT_DEFAULT and GXFONT_DEFAULT_BLACK. The next two parameters indicate the screen coordinates of where to place the text and the final parameter is the text to display.
+
+If we run the program now, we'll see "TEST" displayed in the upper left corner of the screen.  Let's adjust this to show instead the current x coordinate of our player.  We'll switch to use the default black font as it should show up better against the light sky:
+```qbasic
+...
+Sub OnDrawScreen (e As GXEvent)
+    GXDrawText GXFONT_DEFAULT_BLACK, 1, 1, Str$(Fix(GXEntityX(player)))
+End Sub
+...
+```
+Now we can just run to the end of the board and find the x coordinate which should trigger that the player has made it to the end of the level.
+
+<img width="514" height="291" alt="image" src="https://github.com/user-attachments/assets/f01bb15b-7930-4bca-b287-b7e772e608de" />
+
+Let's add a new variable to track our game over state:
+```qbasic
+...
+Const COLLISION_TILE2 = 71
+
+Dim Shared gameOver As Integer
+Dim Shared direction As Integer
+...
+```
+
+Now, let's add the logic to our OnUpdate method to detect the end of game
+```qbasic
+...
+Sub OnUpdate (e As GXEvent)
+    HandlePlayerMovement e
+    
+    If gameOver Then GXSceneStop
+    
+    If GXEntityY(player) > GXSceneHeight Or GXEntityX(player) > 1462 Then
+        gameOver = GX_TRUE
+    End If
+End Sub
+...
+```
+
+Finally, let's update our OnDrawScreen method to remove our test message and show a "Game Over" message when our ```gameOver``` variable has been set to true:
+```qbasic
+...
+Sub OnDrawScreen (e As GXEvent)
+    'GXDrawText GXFONT_DEFAULT_BLACK, 1, 1, Str$(Fix(GXEntityX(player)))
+
+    If gameOver Then
+        Dim As Integer x, y
+        x = GXSceneWidth / 2 - 32
+        y = GXSceneHeight / 2 - 8
+        GXDrawText GXFONT_DEFAULT, x, y, "GAME OVER"
+    End If
+End Sub
+...
+```
+If we run the game now, we'll see our "Game Over" message anytime we fall off the screen or reach the end.  
+
+## Bitmap Fonts
+However, it might be nice to make the message stand out a bit more.  Let's load a custom bitmap font from the following image:
+
+<img width="256" height="54" alt="image" src="https://github.com/user-attachments/assets/419da88b-6064-4e6a-b9d5-e379e97e6ce0" />
+
+We can create our font with the [GXFontCreate](GXFontCreate) method:
+```qbasic
+...
+GXSceneConstrain GXSCENE_CONSTRAIN_TO_MAP
+
+Dim Shared gfont As Long
+gfont = GXFontCreate("img/font.png", 8, 9, _
+                    "0123456789ABCDEF" + GX_CRLF + _
+                    "GHIJKLMNOPQRSTUV" + GX_CRLF + _
+                    "WXYZc>-x'!/")
+GXSceneStart
+...
+````
+The first parameter specifies the path to the file containing the font image.  The next two parameters are the character width and height in pixels.  The last parameter is a string which defines the character map.
+
+With the font loaded we can now use it instead of the default font in our OnDrawScreen method:
+```qbasic
+...
+    If gameOver Then
+        Dim As Integer x, y
+        x = GXSceneWidth / 2 - 32
+        y = GXSceneHeight / 2 - 8
+        'GXDrawText GXFONT_DEFAULT, x, y, "GAME OVER"
+        GXDrawText gfont, x, y, "GAME OVER"
+    End If
+...
+```
+If we run our program again, we'll now see the new font in action:
+
+<img width="516" height="292" alt="image" src="https://github.com/user-attachments/assets/d756363c-b165-4385-914a-997ec971ce50" />
+
+And with that we've come to the end of our platformer tutorial.  You can try out the final version here:  
+[Open in QBJS](https://qbjs.org?src=https://raw.githubusercontent.com/boxgaming/gx/refs/heads/main/project/wiki/platformer-tutorial/part10.zip) |
+[Download](https://raw.githubusercontent.com/boxgaming/gx/refs/heads/main/project/wiki/platformer-tutorial/part10.zip)
+
+## Miscellaneous Notes
+I thought I'd mention a couple of additional items that didn't make it into this tutorial but might be useful to you.
+### Fullscreen Mode
+If you'd like to run your game in full screen mode, simply call the following method after creating your scene:
+```qbasic
+GXFullscreen GX_TRUE
+```
+
+### Hardware Images
+While it might not make a huge difference for a game as simple as this one you can enable hardware image support in QB64 by calling:
+```qbasic
+GXHardwareAcceleration GX_TRUE
+```
+If used, his needs to be the first GX method called in your application.
