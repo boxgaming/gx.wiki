@@ -1,5 +1,7 @@
-For this tutorial we will build this little game below, starting from scratch and building it step-by-step, highlighting the various features of the GX engine along the way.  
-<img width="645" height="363" alt="image" src="https://github.com/user-attachments/assets/36c9ff2b-fdfe-42d1-baad-07953a49da1c" />  
+For this tutorial we will build this little game below, starting from scratch and building it step-by-step, highlighting the various features of the GX engine along the way.
+
+<img width="645" height="363" alt="image" src="https://github.com/user-attachments/assets/36c9ff2b-fdfe-42d1-baad-07953a49da1c" />
+
 If you want to try it out now press play and use the arrow keys to move and space bar to jump:  
 [Open in QBJS](https://qbjs.org?src=https://raw.githubusercontent.com/boxgaming/gx/refs/heads/main/project/wiki/platformer-tutorial/part10.zip) |
 [Download](https://raw.githubusercontent.com/boxgaming/gx/refs/heads/main/project/wiki/platformer-tutorial/part10.zip)
@@ -20,7 +22,7 @@ This sample includes all of the code needed for building the game in QB64, so yo
 - [Part 10 - Game Over](#part-10---game-over)
 
 # Part 1 - The Basics
-If this is your first time making a GX game it is recommended that you take a quick look at the [Basic Concepts](Basic Concepts) page to familiarize yourself with some of the key concepts of the GX engine.
+If this is your first time making a GX game it is recommended that you take a quick look at the [Basic Concepts](Basic-Concepts) page to familiarize yourself with some of the key concepts of the GX engine.
 
 ### A word about coding conventions
 All methods and constants in GX library are prefixed with "GX" to prevent naming collisions.  Methods are further grouped by concept.  For example, all of the methods that can interact with the scene are prefixed with "GXScene" (e.g. [GXSceneCreate](GXSceneCreate), [GXSceneX](GXSceneX), [GXSceneMove](GXSceneMove)).  A listing of the library methods can be found [here](API-Reference) (still a work in progress).
@@ -723,3 +725,67 @@ Our logic here when intersecting with our new collision tile basically checks to
 With these changes we have all of the player movement and collision mechanics in place:  
 [Open in QBJS](https://qbjs.org?src=https://raw.githubusercontent.com/boxgaming/gx/refs/heads/main/project/wiki/platformer-tutorial/part8.zip) |
 [Download](https://raw.githubusercontent.com/boxgaming/gx/refs/heads/main/project/wiki/platformer-tutorial/part8.zip)
+
+
+# Part 9 - Side Scrolling
+Well at this point we have some pretty decent platforming mechanics, but we're missing one important element - side scrolling.  The first thing we need is a map that is larger than the visible screen.  Let's copy the full map from the original post into our work in progress. 
+
+If we run the game now, well... it's not a lot different.  There's a new platform we can jump on and exit the current screen, but the view doesn't follow our player so we can't see what's happening.
+
+<img width="639" height="361" alt="image" src="https://github.com/user-attachments/assets/2f11418a-f7b6-4938-827e-03ff2b7258d9" />
+
+We need to scroll the screen.  We could implement the logic ourselves to change the scene position ([GXScenePos](GXScenePos)) as the player moves through the level.  However, GX has a couple of built in methods that can make this easy for us.  First, we can call [GXSceneFollowEntity](GXSceneFollowEntity) to tell GX to keep our player character centered on the screen.  Then we can call [GXSceneConstrain](GXSceneConstrain) to keep the scene from moving past the edges of our map.
+```qbasic
+...
+GXEntityCollisionOffset player, 3, 5, 3, 0
+
+GXSceneFollowEntity player, GXSCENE_FOLLOW_ENTITY_CENTER
+GXSceneConstrain GXSCENE_CONSTRAIN_TO_MAP
+
+GXSceneStart
+...
+```
+If we run our program again, we will now see the scene stay centered on our player as he moves through the map.
+
+## Backgrounds
+Up to now we've just been rendering our map on top of a plain black background.  We can make this a bit more interesting.  GX has support for multiple background layers.  Let's start with a static background with a blue sky and some wispy clouds.
+```qbasic
+...
+GXSceneScale 2
+
+' Create the background
+Dim As Long bg1
+bg1 = GXBackgroundAdd("img/clouds.png", GXBG_STRETCH)
+
+' Create the map
+GXMapLoad "map/platformer.gxm"
+...
+```
+We pass to the [GXBackgroundAdd](GXBackgroundAdd) method the path to our background image.  The second parameter indicates the background mode.  In this case we will tell it to just stretch the background image to fill the scene.
+
+<img width="646" height="366" alt="image" src="https://github.com/user-attachments/assets/d936c597-8a0b-4d93-85af-fb5e7a065b30" />
+
+Ok this is more interesting, but we can do more.  If we want to add more of a feeling of depth, we can add additional layers that scroll at different rates (parallax scrolling).  Let's add our mountain background and use this method:
+```qbasic
+...
+GXSceneScale 2
+
+' Create the backgrounds
+Dim As Long bg1, bg2
+bg1 = GXBackgroundAdd("img/clouds.png", GXBG_STRETCH)
+bg2 = GXBackgroundAdd("img/mountains.png", GXBG_WRAP)
+GXBackgroundWrapFactor bg2, .25
+
+' Create the map
+GXMapLoad "map/platformer.gxm"
+...
+```
+This time we have specified the wrap mode.  This tells GX to scroll the background image in the direction the scene is moving and to wrap the image so that when the end of the image is reached it repeats the image from the beginning.  This gives the appearance of a continuous image that doesn't have a start or end.  The [GXBackgroundWrapFactor](GXBackgroundWrapFactor) indicates how fast the image will scroll.  The default value of 1 will cause the background to scroll in sync with the scene.  We are passing in a value of .25 which will cause this background to scroll at 1/4th the speed of the scene.
+
+<img width="645" height="363" alt="image" src="https://github.com/user-attachments/assets/36c9ff2b-fdfe-42d1-baad-07953a49da1c" /> 
+
+Here is the updated project up to this point:  
+[Open in QBJS](https://qbjs.org?src=https://raw.githubusercontent.com/boxgaming/gx/refs/heads/main/project/wiki/platformer-tutorial/part9.zip) |
+[Download](https://raw.githubusercontent.com/boxgaming/gx/refs/heads/main/project/wiki/platformer-tutorial/part9.zip)
+
+And with that we're almost done, just one more part to go...
