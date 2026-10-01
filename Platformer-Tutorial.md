@@ -208,3 +208,127 @@ End Sub
 Now if you run the program you will see that our player now appears to be walking left or right based on the keys pressed.  When the keys are released he stops and the walk animation is stopped since we called the [GXAnimationStop](GXAnimationStop) method.  
 [Open in QBJS](https://qbjs.org?src=https://raw.githubusercontent.com/boxgaming/gx/refs/heads/main/project/wiki/platformer-tutorial/part3.zip) |
 [Download](https://raw.githubusercontent.com/boxgaming/gx/refs/heads/main/project/wiki/platformer-tutorial/part3.zip)
+
+
+# Part 4 - Maps
+Ok, so far we have just been walking around in the dark.  Let's look at creating an environment for our player to inhabit.  We'll start by creating a map.
+
+GX has pretty robust support for tile-based maps. What are tile-based maps? Well, they are used in many 2D games to be able to construct large worlds from a relatively small set of reusable image tiles called a tileset.  For our game sample we will be using the following tileset image:
+
+<img width="192" height="96" alt="image" src="https://github.com/user-attachments/assets/603eca3c-4f3b-4f83-abba-010983dbee26" />
+
+This tileset image is made up of 16x16 image tiles.  Each tile in the set is assigned a number based on its position:
+
+<img width="386" height="194" alt="image" src="https://github.com/user-attachments/assets/add4843e-43a4-456d-b3e1-cb14cb2c79f5" />
+
+A map, then, is made up of a collection of these tiles arranged in a grid.  If we want to create a map based on this tileset that fills the screen we can determine the dimensions of the map by dividing the screen dimensions by the tileset size.  Our screen size is 256x144. Dividing this by the tileset size 16x16 we get a map that has 16 columns x 9 rows of tiles.
+
+In order to make creating and maintaining maps a bit easier, GX includes a [Map-Maker](Map Maker) application.  Originally, this was built with [InForm](https://github.com/FellippeHeitor/InForm) and the (source)[https://github.com/boxgaming/gx/tree/main/mapmaker} is included in the GX Github project.  Going forward, there is a [web-based version](https://boxgaming.github.io/gx-mapmaker/).
+
+We'll come back to this later, but first, let's look at what's involved in creating a map programmatically using the GX API.  Understanding this will be important if we want to load map data from an existing source or if we want to get into more advanced procedurally generated maps.  (An example of this is the [url=https://qb64phoenix.com/forum/showthread.php?tid=2824]Wave Function Collapse POC.)
+
+Picking up where we left off in Part 3, let's create a new method to set up our map:
+```qbasic
+Sub LoadMap
+    GXTilesetCreate "img/tileset.png", 16, 16
+    GXMapCreate 16, 9, 1
+
+    GXMapTile 0, 2, 1, 3
+    GXMapTile 0, 3, 1, 15
+    GXMapTile 0, 4, 1, 15
+    GXMapTile 0, 5, 1, 15
+End Sub
+```
+Before creating our map we need to first load the tileset we described above with the [GXTilesetCreate](GXTilesetCreate) method.  The first parameter should indicate the image file which contains the tileset. The next two parameters indicated the width and height of the tiles in the set. Then we create a new map with the [GXMapCreate](GXMapCreate) method. This method expects us to pass in the number of columns, rows, and layers the map should contain. We'll keep it simple for now and start with a single layer.
+
+The next set of calls to [GXMapTile](GXMapTile) will place a tile in the map at the specified column, row and layer.  The last parameter is the tile id which is derived from its position in the tileset image.
+
+Let's call our new method after we initialize the scene:
+```qbasic
+...
+
+GXSceneCreate 256, 144
+GXSceneScale 2
+
+LoadMap
+
+...
+```
+
+If we run the program now, we'll see the beginnings of our map:
+
+<img width="641" height="363" alt="image" src="https://github.com/user-attachments/assets/d15f81ef-7a42-47fd-baa3-30d5acfe4c23" />
+
+This would be a bit tedious to add an individual call to [GXMapTile](GXMapTile) for every single tile in the map.  So, let's add some basic map data:
+```qbasic
+...
+
+mapLayer1:
+Data  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+Data  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+Data  3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1
+Data 15, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,13
+Data 15, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,13
+Data 15, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,13
+Data 15, 0, 0, 0, 0, 0, 0, 1, 3, 0, 0, 0, 0, 0, 0,13
+Data 15, 0, 0, 0, 0, 0, 0,13,15, 0, 0, 0, 0, 0, 0,13
+Data 28, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2,30
+
+Sub GXOnGameEvent (e As GXEvent)
+...
+```
+
+Then let's update our LoadMap method to load the map tiles from our data section:
+```qbasic
+Sub LoadMap
+    GXTilesetCreate "img/tileset.png", 16, 16
+    GXMapCreate 16, 9, 1
+
+    Dim As Integer col, row, tile, layer
+    For layer = 1 To GXMapLayers
+        For row = 0 To GXSceneRows - 1
+            For col = 0 To GXSceneColumns - 1
+                Read tile
+                GXMapTile col, row, layer, tile
+            Next col
+        Next row
+    Next layer
+End Sub
+```
+
+That's starting to look more interesting:
+
+<img width="640" height="360" alt="image" src="https://github.com/user-attachments/assets/ff49160b-a0bc-4d69-8f4b-883b28e46585" />
+
+Let's add some more detail now by adding another layer of tiles.  First add the additional layer data:
+```qbasic
+...
+
+mapLayer2:
+Data  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+Data  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+Data  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+Data  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+Data  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+Data  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+Data  0, 0,53,54, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+Data  0, 0,65,66, 0, 0, 0, 0, 0, 0, 0, 0,50, 0, 0, 0
+Data  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+
+...
+```
+
+Then adjust the call to GXMapCreate in our LoadMap method to initialize two layers:
+```qbasic
+...
+    GXMapCreate 16, 9, 2
+...
+```
+
+Here is the completed exercise:  
+[Open in QBJS](https://qbjs.org?src=https://raw.githubusercontent.com/boxgaming/gx/refs/heads/main/project/wiki/platformer-tutorial/part4.zip) |
+[Download](https://raw.githubusercontent.com/boxgaming/gx/refs/heads/main/project/wiki/platformer-tutorial/part4.zip)
+
+Now we have the beginnings of an interesting environment for our player.  However, there are two issues that become apparent...  He can walk right through walls and seems to be floating in the air.
+
+In part 5 we'll look at addressing this with collision detection.
